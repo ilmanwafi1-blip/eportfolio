@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Ilman Wafi's personal academic and professional e-portfolio.">
+
     <title>Ilman Wafi | E-Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -12,81 +14,397 @@
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav class="navbar">
-            <a href="index.html" class="logo">IW.</a>
+    <!-- Background Effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="career-exploration.html">Career Exploration</a></li>
+    <!-- Navigation -->
+    <header class="header" id="top">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                IW<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="active">Home</a>
+                </li>
+
+                <!-- Career Exploration Drawer -->
+                <li class="has-drawer">
+
+                    <a href="career-exploration.html"
+                       id="careerDrawerTrigger"
+                       aria-haspopup="true"
+                       aria-expanded="false">
+
+                        Career Exploration
+                        <span class="drawer-arrow">⌄</span>
+
+                    </a>
+
+                    <aside class="section-drawer"
+                           id="careerDrawer"
+                           aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Career Exploration</h2>
+                        </div>
+
+                        <nav class="drawer-links"
+                             aria-label="Career exploration sections">
+
+                            <a href="career-exploration.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
+
+                            <a href="career-exploration.html#careers">
+                                <span>02</span> Explore Career Paths
+                            </a>
+
+                            <a href="career-exploration.html#devsecops">
+                                <span>03</span> DevSecOps Engineer
+                            </a>
+
+                            <a href="career-exploration.html#sysadmin">
+                                <span>04</span> System Administrator
+                            </a>
+
+                            <a href="career-exploration.html#appsec">
+                                <span>05</span> Application Security Engineer
+                            </a>
+
+                            <a href="career-exploration.html#comparison">
+                                <span>06</span> Career Comparison
+                            </a>
+
+                            <a href="career-exploration.html#reflection">
+                                <span>07</span> Personal Reflection
+                            </a>
+
+                            <a href="career-exploration.html#references">
+                                <span>08</span> Research References
+                            </a>
+
+                        </nav>
+
+                    </aside>
+
+                </li>
+
                 <li><a href="selected-career.html">Selected Career</a></li>
                 <li><a href="future-prospects.html">Future Prospects</a></li>
                 <li><a href="skills-gap.html">Skills & Gaps</a></li>
                 <li><a href="development-plan.html">Development Plan</a></li>
                 <li><a href="reflection.html">Reflection</a></li>
                 <li><a href="evidence.html">Evidence</a></li>
+
             </ul>
+
         </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Drawer Overlay: Keep only one -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
     <main>
+
+        <!-- Hero Section -->
         <section class="hero">
+
             <div class="hero-content">
 
-                <p class="hero-label">WELCOME TO MY E-PORTFOLIO</p>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    COMPUTER SCIENCE STUDENT
+                </div>
+
+                <p class="hero-label">WELCOME TO MY DIGITAL SPACE</p>
 
                 <h1>
-                    Hi, I'm <span>Ilman Wafi.</span>
+                    Hi, I'm <span class="gradient-text">Ilman Wafi.</span>
                 </h1>
 
                 <h2>
-                    Computer Science Student
+                    Exploring Technology.<br>
+                    Building My Future.
                 </h2>
 
-                <p>
-                    Welcome to my personal e-portfolio.
-                    Explore my academic background, career interests,
-                    technical skills and professional development journey.
+                <p class="hero-description">
+                    A Computer Science student specialising in Software
+                    Development, with an interest in programming,
+                    software engineering and cybersecurity.
+                    This portfolio documents my academic journey,
+                    career exploration and professional development.
                 </p>
 
-                <a href="career-exploration.html" class="btn">
-                    Explore My Portfolio →
+                <div class="hero-buttons">
+
+                    <a href="career-exploration.html" class="btn btn-primary">
+                        Explore My Portfolio
+                        <span>→</span>
+                    </a>
+
+                    <a href="selected-career.html" class="btn btn-outline">
+                        My Career Direction
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+                    <div>
+                        <strong>UniSZA</strong>
+                        <span>University</span>
+                    </div>
+
+                    <div class="meta-divider"></div>
+
+                    <div>
+                        <strong>Software Development</strong>
+                        <span>Programme</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Decorative Visual -->
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="profile-card">
+
+                    <div class="profile-card-top">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">developer.profile</span>
+                    </div>
+
+                    <div class="profile-card-content">
+
+                        <div class="profile-icon">
+                            <span>IW</span>
+                        </div>
+
+                        <h3>Ilman Wafi</h3>
+                        <p>Software Development Student</p>
+
+                        <div class="profile-divider"></div>
+
+                        <div class="code-line">
+                            <span class="code-purple">const</span>
+                            <span class="code-blue"> passion</span> =
+                            <span class="code-green">"Technology"</span>;
+                        </div>
+
+                        <div class="code-line">
+                            <span class="code-purple">const</span>
+                            <span class="code-blue"> goal</span> =
+                            <span class="code-green">"Keep Learning"</span>;
+                        </div>
+
+                        <div class="code-line">
+                            <span class="code-purple">const</span>
+                            <span class="code-blue"> future</span> =
+                            <span class="code-green">"In Progress"</span>;
+                        </div>
+
+                        <div class="profile-status">
+                            <span class="status-dot"></span>
+                            Always learning, always improving.
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-one">
+                    &lt;/&gt; Development
+                </div>
+
+                <div class="floating-tag tag-two">
+                    Security & Technology
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">01 / INTRODUCTION</p>
+                <h2>Getting to Know <span>Me.</span></h2>
+                <p>
+                    A little introduction to my academic background,
+                    interests and aspirations.
+                </p>
+            </div>
+
+            <div class="about-content" data-reveal>
+
+                <div class="about-text">
+                    <h3>My Academic Journey</h3>
+
+                    <p>
+                        I am currently pursuing a Bachelor of Computer
+                        Science (Software Development) with Honours at
+                        Universiti Sultan Zainal Abidin (UniSZA).
+                    </p>
+
+                    <p>
+                        Throughout my studies, I have developed an
+                        interest in software development, programming,
+                        database management and computer security.
+                        I am continuously working to strengthen my
+                        technical knowledge and practical abilities.
+                    </p>
+
+                    <p>
+                        This e-portfolio represents my exploration of
+                        computing career pathways and my preparation
+                        for the security-related responsibilities
+                        of the technology industry.
+                    </p>
+
+                    <a href="career-exploration.html" class="text-link">
+                        Discover my career journey →
+                    </a>
+                </div>
+
+                <div class="about-highlight">
+
+                    <div class="highlight-icon">01</div>
+                    <h3>Learn</h3>
+                    <p>Continuously expanding my technical knowledge.</p>
+
+                    <div class="highlight-icon">02</div>
+                    <h3>Develop</h3>
+                    <p>Applying knowledge through practical projects.</p>
+
+                    <div class="highlight-icon">03</div>
+                    <h3>Improve</h3>
+                    <p>Preparing for future professional challenges.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Portfolio Sections -->
+        <section class="section portfolio-section">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">02 / EXPLORE MY PORTFOLIO</p>
+                <h2>What You'll <span>Find Here.</span></h2>
+                <p>
+                    Explore the different aspects of my career
+                    exploration and professional development.
+                </p>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <a href="career-exploration.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">01</span>
+                    <div class="card-icon">⌘</div>
+                    <h3>Career Exploration</h3>
+                    <p>Explore three security-related computing career pathways.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="selected-career.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">02</span>
+                    <div class="card-icon">◈</div>
+                    <h3>Selected Career</h3>
+                    <p>Discover my preferred career and its connection to network security.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="future-prospects.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">03</span>
+                    <div class="card-icon">↗</div>
+                    <h3>Future Prospects</h3>
+                    <p>Understand emerging technologies and future career developments.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="skills-gap.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">04</span>
+                    <div class="card-icon">✧</div>
+                    <h3>Skills & Competency Gaps</h3>
+                    <p>Evaluate my existing skills and identify areas for improvement.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="development-plan.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">05</span>
+                    <div class="card-icon">◎</div>
+                    <h3>Development Plan</h3>
+                    <p>Explore my personal learning goals and career development roadmap.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="reflection.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">06</span>
+                    <div class="card-icon">✎</div>
+                    <h3>Personal Reflection</h3>
+                    <p>Reflect on my learning experience and professional readiness.</p>
+                    <span class="card-link">Explore section →</span>
+                </a>
+
+                <a href="evidence.html"
+                   class="portfolio-card" data-reveal>
+                    <span class="card-number">07</span>
+                    <div class="card-icon">▤</div>
+                    <h3>Supporting Evidence</h3>
+                    <p>View supporting materials, references and professional resources.</p>
+                    <span class="card-link">Explore section →</span>
                 </a>
 
             </div>
-        </section>
-
-        <!-- Academic Introduction -->
-        <section class="introduction" data-reveal>
-
-            <p class="section-label">GET TO KNOW ME</p>
-
-            <h2 data-reveal>About Me</h2>
-
-            <p data-reveal>
-                I am currently pursuing a Bachelor of Computer Science
-                (Software Development) with Honours at Universiti Sultan
-                Zainal Abidin (UniSZA).
-
-                My interests include software development, programming
-                and computer security. Through this portfolio, I aim to
-                explore my career direction and evaluate my readiness
-                for future security-related responsibilities.
-            </p>
-
-            <a href="career-exploration.html">
-                Discover My Career Direction →
-            </a>
 
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Ilman Wafi. All Rights Reserved.</p>
+    <footer class="footer">
+
+        <a href="index.html" class="logo">IW<span>.</span></a>
+
+        <p>
+            © 2026 Ilman Wafi. Built with HTML, CSS and JavaScript.
+        </p>
+
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+
     </footer>
 
     <script src="js/main.js"></script>
