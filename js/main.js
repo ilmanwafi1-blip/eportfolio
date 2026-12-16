@@ -7,51 +7,51 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 1. SCROLL REVEAL ANIMATION
 
-// =================================
-// 1. SCROLL REVEAL ANIMATION
-// =================================
+    // =================================
+    // 1. SCROLL REVEAL ANIMATION
+    // =================================
 
-const revealElements = document.querySelectorAll("[data-reveal]");
+    const revealElements = document.querySelectorAll("[data-reveal]");
 
-if ("IntersectionObserver" in window) {
+    if ("IntersectionObserver" in window) {
 
-    const observer = new IntersectionObserver((entries) => {
+        const observer = new IntersectionObserver((entries) => {
 
-        entries.forEach((entry) => {
+            entries.forEach((entry) => {
 
-            if (entry.isIntersecting) {
+                if (entry.isIntersecting) {
 
-                // Show element when it enters the screen
-                entry.target.classList.add("revealed");
+                    // Show element when it enters the screen
+                    entry.target.classList.add("revealed");
 
-            } else {
+                } else {
 
-                // Hide element when it leaves the screen
-                entry.target.classList.remove("revealed");
+                    // Hide element when it leaves the screen
+                    entry.target.classList.remove("revealed");
 
-            }
+                }
+
+            });
+
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach((element) => {
+
+            element.classList.add("js-reveal");
+            observer.observe(element);
 
         });
 
-    }, {
-        threshold: 0.15
-    });
+    } else {
 
-    revealElements.forEach((element) => {
+        // Fallback for browsers without IntersectionObserver
+        revealElements.forEach((element) => {
+            element.classList.add("revealed");
+        });
 
-        element.classList.add("js-reveal");
-        observer.observe(element);
-
-    });
-
-} else {
-
-    // Fallback for browsers without IntersectionObserver
-    revealElements.forEach((element) => {
-        element.classList.add("revealed");
-    });
-
-}
+    }
 
     // 2. MOBILE NAVIGATION
 
@@ -121,211 +121,257 @@ if ("IntersectionObserver" in window) {
     });
 
 
-    
 
 
-// =================================
-// GLOBAL NAVIGATION DRAWER SYSTEM
-// =================================
 
-const drawerOverlay = document.getElementById("drawerOverlay");
-const drawerParents = document.querySelectorAll(".has-drawer");
+    // =================================
+    // GLOBAL NAVIGATION DRAWER SYSTEM
+    // =================================
 
-const isMobile = () => window.innerWidth <= 850;
+    const drawerOverlay = document.getElementById("drawerOverlay");
+    const drawerParents = document.querySelectorAll(".has-drawer");
 
-// Delay before closing a drawer
-let drawerCloseTimer = null;
+    const isMobile = () => window.innerWidth <= 850;
 
-function cancelDrawerClose() {
-    clearTimeout(drawerCloseTimer);
-}
+    // Delay before closing a drawer
+    let drawerCloseTimer = null;
 
-function scheduleDrawerClose() {
-    cancelDrawerClose();
-
-    drawerCloseTimer = setTimeout(() => {
-        closeAllDrawers();
-    }, 500);
-}
-
-
-// OPEN DRAWER
-function openDrawer(parent) {
-  cancelDrawerClose();
-
-    const trigger = parent.querySelector(":scope > a");
-    const drawer = parent.querySelector(".section-drawer");
-
-    if (!trigger || !drawer || !drawerOverlay) {
-        console.error("Invalid drawer structure:", parent);
-        return;
+    function cancelDrawerClose() {
+        clearTimeout(drawerCloseTimer);
     }
 
-    // Close other drawers
-    closeAllDrawers();
+    function scheduleDrawerClose() {
+        cancelDrawerClose();
 
-    // Check whether the drawer would exceed the right screen edge
-    if (!isMobile()) {
-
-        const parentPosition = parent.getBoundingClientRect();
-        const drawerWidth = drawer.offsetWidth;
-
-        const exceedsScreen =
-            parentPosition.left + drawerWidth > window.innerWidth - 20;
-
-        parent.classList.toggle("drawer-align-right", exceedsScreen);
-
+        drawerCloseTimer = setTimeout(() => {
+            closeAllDrawers();
+        }, 500);
     }
 
-    parent.classList.add("drawer-active");
-    drawer.classList.add("is-open");
 
-    trigger.setAttribute("aria-expanded", "true");
-    drawer.setAttribute("aria-hidden", "false");
-
-    drawerOverlay.classList.add("is-open");
-
-}
-
-
-// CLOSE ALL DRAWERS
-function closeAllDrawers() {
-
-    drawerParents.forEach((parent) => {
+    // OPEN DRAWER
+    function openDrawer(parent) {
+        cancelDrawerClose();
 
         const trigger = parent.querySelector(":scope > a");
         const drawer = parent.querySelector(".section-drawer");
 
-        parent.classList.remove("drawer-active");
-        parent.classList.remove("drawer-align-right");
-
-        if (drawer) {
-            drawer.classList.remove("is-open");
-            drawer.setAttribute("aria-hidden", "true");
+        if (!trigger || !drawer || !drawerOverlay) {
+            console.error("Invalid drawer structure:", parent);
+            return;
         }
 
-        if (trigger) {
-            trigger.setAttribute("aria-expanded", "false");
+        // Close other drawers
+        closeAllDrawers();
+
+        // Check whether the drawer would exceed the right screen edge
+        if (!isMobile()) {
+
+            const parentPosition = parent.getBoundingClientRect();
+            const drawerWidth = drawer.offsetWidth;
+
+            const exceedsScreen =
+                parentPosition.left + drawerWidth > window.innerWidth - 20;
+
+            parent.classList.toggle("drawer-align-right", exceedsScreen);
+
         }
 
-    });
+        parent.classList.add("drawer-active");
+        drawer.classList.add("is-open");
 
-    if (drawerOverlay) {
-        drawerOverlay.classList.remove("is-open");
+        trigger.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+
+        drawerOverlay.classList.add("is-open");
+
     }
 
-}
 
+    // CLOSE ALL DRAWERS
+    function closeAllDrawers() {
 
-// REGISTER ALL DRAWERS
-drawerParents.forEach((parent) => {
+        drawerParents.forEach((parent) => {
 
-    const trigger = parent.querySelector(":scope > a");
+            const trigger = parent.querySelector(":scope > a");
+            const drawer = parent.querySelector(".section-drawer");
 
-    if (!trigger || !parent.querySelector(".section-drawer")) {
-        console.error("Missing drawer elements:", parent);
-        return;
+            parent.classList.remove("drawer-active");
+            parent.classList.remove("drawer-align-right");
+
+            if (drawer) {
+                drawer.classList.remove("is-open");
+                drawer.setAttribute("aria-hidden", "true");
+            }
+
+            if (trigger) {
+                trigger.setAttribute("aria-expanded", "false");
+            }
+
+        });
+
+        if (drawerOverlay) {
+            drawerOverlay.classList.remove("is-open");
+        }
+
     }
 
-    // DESKTOP: Hover to open
-parent.addEventListener("mouseenter", () => {
 
-    if (!isMobile()) {
-        cancelDrawerClose();
-        openDrawer(parent);
-    }
+    // REGISTER ALL DRAWERS
+    drawerParents.forEach((parent) => {
 
-});
+        const trigger = parent.querySelector(":scope > a");
 
-parent.addEventListener("mouseleave", () => {
+        if (!trigger || !parent.querySelector(".section-drawer")) {
+            console.error("Missing drawer elements:", parent);
+            return;
+        }
 
-    if (!isMobile()) {
-        scheduleDrawerClose();
-    }
+        // DESKTOP: Hover to open
+        parent.addEventListener("mouseenter", () => {
 
-});
-
-// Keep drawer open while cursor is inside it
-const drawer = parent.querySelector(".section-drawer");
-
-drawer.addEventListener("mouseenter", () => {
-
-    if (!isMobile()) {
-        cancelDrawerClose();
-    }
-
-});
-
-drawer.addEventListener("mouseleave", () => {
-
-    if (!isMobile()) {
-        scheduleDrawerClose();
-    }
-
-});
-
-    // MOBILE: Tap to open or close
-    trigger.addEventListener("click", (event) => {
-
-        if (isMobile()) {
-
-            event.preventDefault();
-
-            if (parent.classList.contains("drawer-active")) {
-                closeAllDrawers();
-            } else {
+            if (!isMobile()) {
+                cancelDrawerClose();
                 openDrawer(parent);
             }
 
-        }
+        });
+
+        parent.addEventListener("mouseleave", () => {
+
+            if (!isMobile()) {
+                scheduleDrawerClose();
+            }
+
+        });
+
+        // Keep drawer open while cursor is inside it
+        const drawer = parent.querySelector(".section-drawer");
+
+        drawer.addEventListener("mouseenter", () => {
+
+            if (!isMobile()) {
+                cancelDrawerClose();
+            }
+
+        });
+
+        drawer.addEventListener("mouseleave", () => {
+
+            if (!isMobile()) {
+                scheduleDrawerClose();
+            }
+
+        });
+
+        // MOBILE: Tap to open or close
+        trigger.addEventListener("click", (event) => {
+
+            if (isMobile()) {
+
+                event.preventDefault();
+
+                if (parent.classList.contains("drawer-active")) {
+                    closeAllDrawers();
+                } else {
+                    openDrawer(parent);
+                }
+
+            }
+
+        });
 
     });
 
-});
 
-
-// CLOSE WHEN OVERLAY IS CLICKED
-if (drawerOverlay) {
-    drawerOverlay.addEventListener("click", closeAllDrawers);
-}
-
-
-// CLOSE AFTER SELECTING A DRAWER LINK
-document.querySelectorAll(".section-drawer .drawer-links a")
-.forEach((link) => {
-
-    link.addEventListener("click", () => {
-
-        closeAllDrawers();
-
-        if (isMobile()) {
-
-            if (navLinks) {
-                navLinks.classList.remove("open");
-            }
-
-            if (menuToggle) {
-                menuToggle.setAttribute("aria-expanded", "false");
-            }
-
-        }
-
-    });
-
-});
-
-
-// CLOSE WITH ESCAPE
-document.addEventListener("keydown", (event) => {
-
-    if (event.key === "Escape") {
-        closeAllDrawers();
+    // CLOSE WHEN OVERLAY IS CLICKED
+    if (drawerOverlay) {
+        drawerOverlay.addEventListener("click", closeAllDrawers);
     }
 
+
+    // CLOSE AFTER SELECTING A DRAWER LINK
+    document.querySelectorAll(".section-drawer .drawer-links a")
+        .forEach((link) => {
+
+            link.addEventListener("click", () => {
+
+                closeAllDrawers();
+
+                if (isMobile()) {
+
+                    if (navLinks) {
+                        navLinks.classList.remove("open");
+                    }
+
+                    if (menuToggle) {
+                        menuToggle.setAttribute("aria-expanded", "false");
+                    }
+
+                }
+
+            });
+
+        });
+
+
+    // CLOSE WITH ESCAPE
+    document.addEventListener("keydown", (event) => {
+
+        if (event.key === "Escape") {
+            closeAllDrawers();
+        }
+
+    });
+
+
+    // RESET DRAWERS WHEN SCREEN SIZE CHANGES
+    window.addEventListener("resize", closeAllDrawers);
+
 });
 
+// Participation Photo Gallery
+const involvementPhoto = document.getElementById("involvementPhoto");
+const involvementTitle = document.getElementById("involvementTitle");
+const involvementDescription = document.getElementById("involvementDescription");
 
-// RESET DRAWERS WHEN SCREEN SIZE CHANGES
-window.addEventListener("resize", closeAllDrawers);
+if (involvementPhoto) {
 
-});
+    const activities = [
+        {
+            image: "assets/images/activity-1.webp",
+            title: "PMFIK Activities",
+            description: "My involvement in organizing faculty activities and promoting sportsmanship, unity and collaboration."
+        },
+        {
+            image: "assets/images/activity-2.webp",
+            title: "Top Coders Coding Challenge 2026",
+            description: "Achieved third place in the Top Coders Coding Challenge 2026, demonstrating my problem-solving and programming skills."
+        },
+        {
+            image: "assets/images/activity-3.webp",
+            title: "SAF Edisi ke-14",
+            description: "Represented the Faculty of Informatics and Computing in Sukan Antara Fakulti."
+        }
+    ];
+
+    let currentActivity = 0;
+
+    involvementPhoto.addEventListener("click", function () {
+
+        currentActivity = (currentActivity + 1) % activities.length;
+
+        const activity = activities[currentActivity];
+
+        involvementPhoto.style.opacity = "0";
+
+        setTimeout(() => {
+            involvementPhoto.src = activity.image;
+            involvementPhoto.alt = activity.title;
+            involvementTitle.textContent = activity.title;
+            involvementDescription.textContent = activity.description;
+            involvementPhoto.style.opacity = "1";
+        }, 200);
+
+    });
+}
