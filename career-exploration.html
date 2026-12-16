@@ -1,10 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Career exploration and research into DevSecOps, System Administration and Application Security.">
+    <meta name="description"
+        content="Career exploration and research into DevSecOps, System Administration and Application Security.">
     <title>Career Exploration | Ilman Wafi</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -16,114 +17,253 @@
     <div class="background-glow glow-one"></div>
     <div class="background-glow glow-two"></div>
 
-   
 
-<!-- GLOBAL NAVIGATION -->
-<header class="header" id="top">
 
-    <nav class="navbar">
+    <!-- GLOBAL NAVIGATION -->
+    <header class="header" id="top">
 
-        <a href="index.html" class="logo">
-            IW<span>.</span>
-        </a>
+        <nav class="navbar">
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+            <a href="index.html" class="logo">
+                IW<span>.</span>
+            </a>
 
-        <ul class="nav-links" id="navLinks">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+            <ul class="nav-links" id="navLinks">
 
-            <!-- Career Exploration Dropdown -->
-            <li class="has-drawer">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-                <a href="career-exploration.html"
-                   id="careerDrawerTrigger"
-                   aria-haspopup="true"
-                   aria-expanded="false">
+                <!-- Career Exploration Dropdown -->
+                <li class="has-drawer">
 
-                    Career Exploration
-                    <span class="drawer-arrow">⌄</span>
+                    <a href="career-exploration.html" id="careerDrawerTrigger" class="active" aria-haspopup="true"
+                        aria-expanded="false">
 
-                </a>
+                        Career Exploration
+                        <span class="drawer-arrow">⌄</span>
 
-                <aside class="section-drawer"
-                       id="careerDrawer"
-                       aria-hidden="true">
+                    </a>
 
-                    <div class="drawer-header">
-                        <span class="section-label">QUICK NAVIGATION</span>
-                        <h2>Career Exploration</h2>
-                    </div>
+                    <aside class="section-drawer" id="careerDrawer" aria-hidden="true">
 
-                    <nav class="drawer-links"
-                         aria-label="Career exploration sections">
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Career Exploration</h2>
+                        </div>
 
-                        <a href="career-exploration.html#overview">
-                            <span>01</span> Career Overview
-                        </a>
+                        <nav class="drawer-links" aria-label="Career exploration sections">
 
-                        <a href="career-exploration.html#careers">
-                            <span>02</span> Explore Career Paths
-                        </a>
+                            <a href="career-exploration.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
 
-                        <a href="career-exploration.html#devsecops">
-                            <span>03</span> DevSecOps Engineer
-                        </a>
+                            <a href="career-exploration.html#introduction">
+                                <span>02</span> Introduction
+                            </a>
 
-                        <a href="career-exploration.html#sysadmin">
-                            <span>04</span> System Administrator
-                        </a>
+                            <a href="career-exploration.html#careers">
+                                <span>03</span> Explore Career Paths
+                            </a>
 
-                        <a href="career-exploration.html#appsec">
-                            <span>05</span> Application Security Engineer
-                        </a>
+                            <a href="career-exploration.html#devsecops">
+                                <span>04</span> DevSecOps Engineer
+                            </a>
 
-                        <a href="career-exploration.html#comparison">
-                            <span>06</span> Career Comparison
-                        </a>
+                            <a href="career-exploration.html#sysadmin">
+                                <span>05</span> System Administrator
+                            </a>
 
-                        <a href="career-exploration.html#reflection">
-                            <span>07</span> Personal Reflection
-                        </a>
+                            <a href="career-exploration.html#appsec">
+                                <span>06</span> Application Security Engineer
+                            </a>
 
-                        <a href="career-exploration.html#references">
-                            <span>08</span> Research References
-                        </a>
+                            <a href="career-exploration.html#comparison">
+                                <span>07</span> Career Comparison
+                            </a>
 
-                    </nav>
+                            <a href="career-exploration.html#reflection">
+                                <span>08</span> Overall Reflection
+                            </a>
 
-                </aside>
+                            <a href="career-exploration.html#references">
+                                <span>09</span> Research References
+                            </a>
 
-            </li>
+                        </nav>
 
-            <li><a href="selected-career.html">Selected Career</a></li>
+                    </aside>
 
-            <li><a href="future-prospects.html">Future Prospects</a></li>
+                </li>
+                <!-- Selected Career Drawer -->
+                <li class="has-drawer">
+                    <a href="selected-career.html" id="selectedCareerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+                        Selected Career
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
 
-            <li><a href="skills-gap.html">Skills & Gaps</a></li>
+                    <aside class="section-drawer" id="selectedCareerDrawer" aria-hidden="true">
 
-            <li><a href="development-plan.html">Development Plan</a></li>
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Selected Career</h2>
+                        </div>
 
-            <li><a href="reflection.html">Reflection</a></li>
+                        <nav class="drawer-links" aria-label="Selected career sections">
+                            <a href="selected-career.html#overview">Overview</a>
+                            <a href="selected-career.html#motivation">Career Motivation</a>
+                            <a href="selected-career.html#responsibilities">Responsibilities</a>
+                            <a href="selected-career.html#competencies">Required Competencies</a>
+                            <a href="selected-career.html#technologies">Technologies</a>
+                            <a href="selected-career.html#readiness">Career Readiness</a>
+                            <a href="selected-career.html#preparation">Preparation</a>
+                            <a href="selected-career.html#vision">Future Vision</a>
+                        </nav>
+                    </aside>
+                </li>
+                <!-- Future Prospects Drawer -->
+                <li class="has-drawer">
+                    <a href="future-prospects.html" id="futureProspectsDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
 
-            <li><a href="evidence.html">Evidence</a></li>
+                        Future Prospects
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
 
-        </ul>
+                    <aside class="section-drawer" id="futureProspectsDrawer" aria-hidden="true">
 
-    </nav>
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Future Prospects</h2>
+                        </div>
 
-</header>
+                        <nav class="drawer-links" aria-label="Future prospects sections">
+                            <a href="future-prospects.html#overview">Overview</a>
+                            <a href="future-prospects.html#career-opportunities">Career Opportunities</a>
+                            <a href="future-prospects.html#industry-trends">Industry Trends</a>
+                            <a href="future-prospects.html#future-outlook">Future Outlook</a>
+                        </nav>
 
-<!-- Drawer Overlay -->
-<div class="drawer-overlay" id="drawerOverlay"></div>
+                    </aside>
+                </li>
+                <!-- Skills & Gaps Drawer -->
+                <li class="has-drawer">
+                    <a href="skills-gap.html" id="skillsGapDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Skills & Gaps
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="skillsGapDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Skills & Gaps</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Skills and gaps sections">
+                            <a href="skills-gap.html#overview">Overview</a>
+                            <a href="skills-gap.html#current-skills">Current Skills</a>
+                            <a href="skills-gap.html#required-skills">Required Skills</a>
+                            <a href="skills-gap.html#skills-gap">Skills Gap Analysis</a>
+                            <a href="skills-gap.html#improvement">Areas for Improvement</a>
+                        </nav>
+                    </aside>
+                </li>
+
+                <!-- Development Plan Drawer -->
+                <li class="has-drawer">
+                    <a href="development-plan.html" id="developmentPlanDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Development Plan
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="developmentPlanDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Development Plan</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Development plan sections">
+                            <a href="development-plan.html#overview">Overview</a>
+                            <a href="development-plan.html#short-term">Short-Term Goals</a>
+                            <a href="development-plan.html#medium-term">Medium-Term Goals</a>
+                            <a href="development-plan.html#long-term">Long-Term Goals</a>
+                            <a href="development-plan.html#action-plan">Action Plan</a>
+                            <a href="development-plan.html#timeline">Development Timeline</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Reflection Drawer-->
+                <li class="has-drawer">
+                    <a href="reflection.html" id="reflectionDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Reflection
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="reflectionDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Reflection</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Reflection sections">
+                            <a href="reflection.html#overview">Overview</a>
+                            <a href="reflection.html#learning-experience">Learning Experience</a>
+                            <a href="reflection.html#challenges">Challenges Faced</a>
+                            <a href="reflection.html#personal-growth">Personal Growth</a>
+                            <a href="reflection.html#future-improvement">Future Improvement</a>
+                            <a href="reflection.html#conclusion">Conclusion</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Evidence Drawer-->
+                <li class="has-drawer">
+                    <a href="evidence.html" id="evidenceDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Evidence
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="evidenceDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Evidence</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Evidence sections">
+                            <a href="evidence.html#overview">Overview</a>
+                            <a href="evidence.html#certificates">Certificates</a>
+                            <a href="evidence.html#projects">Projects</a>
+                            <a href="evidence.html#activities">Activities</a>
+                            <a href="evidence.html#achievements">Achievements</a>
+                        </nav>
+
+                    </aside>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Drawer Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
 
     <main>
 
@@ -196,7 +336,7 @@
 
 
         <!-- CAREER INTRODUCTION -->
-        <section class="section career-intro" data-reveal>
+        <section class="section career-intro" id="introduction" data-reveal>
 
             <div class="section-heading">
                 <p class="section-label">01 / INTRODUCTION</p>
@@ -313,8 +453,8 @@
                             <h4>Tech Mahindra</h4>
                             <p>DevSecOps Engineer opportunity</p>
                             <span class="job-date">Accessed 13 December 2026</span>
-                            <a href="https://www.linkedin.com/jobs/view/4491493493/"
-                               target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.linkedin.com/jobs/view/4491493493/" target="_blank"
+                                rel="noopener noreferrer">
                                 View LinkedIn Advertisement ↗
                             </a>
                         </div>
@@ -324,8 +464,8 @@
                             <h4>Accenture Southeast Asia</h4>
                             <p>DevSecOps-related opportunity</p>
                             <span class="job-date">Accessed 13 December 2026</span>
-                            <a href="https://www.linkedin.com/jobs/view/4486704310/"
-                               target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.linkedin.com/jobs/view/4486704310/" target="_blank"
+                                rel="noopener noreferrer">
                                 View LinkedIn Advertisement ↗
                             </a>
                         </div>
@@ -339,11 +479,16 @@
                     <h3>Main Responsibilities</h3>
 
                     <ul class="career-list">
-                        <li>Integrate security controls and automated security checks into CI/CD pipelines using a shift-left approach.</li>
-                        <li>Configure and manage DevSecOps tools, including source code control, code scanning, static and dynamic analysis, dependency management and artefact management.</li>
-                        <li>Implement automated functional, regression and security testing within development pipelines.</li>
-                        <li>Develop and maintain backend systems, APIs and continuous integration and deployment pipelines.</li>
-                        <li>Monitor system performance and availability, participate in code reviews and collaborate with cross-functional teams.</li>
+                        <li>Integrate security controls and automated security checks into CI/CD pipelines using a
+                            shift-left approach.</li>
+                        <li>Configure and manage DevSecOps tools, including source code control, code scanning, static
+                            and dynamic analysis, dependency management and artefact management.</li>
+                        <li>Implement automated functional, regression and security testing within development
+                            pipelines.</li>
+                        <li>Develop and maintain backend systems, APIs and continuous integration and deployment
+                            pipelines.</li>
+                        <li>Monitor system performance and availability, participate in code reviews and collaborate
+                            with cross-functional teams.</li>
                     </ul>
                 </div>
 
@@ -557,8 +702,8 @@
                             <h4>DUG</h4>
                             <p>System Administrator (HPC)</p>
                             <span class="job-date">Accessed 13 December 2026</span>
-                            <a href="https://www.linkedin.com/jobs/view/4492822153/"
-                               target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.linkedin.com/jobs/view/4492822153/" target="_blank"
+                                rel="noopener noreferrer">
                                 View LinkedIn Advertisement ↗
                             </a>
                         </div>
@@ -568,8 +713,8 @@
                             <h4>Linux Patch Management Support</h4>
                             <p>System Administration / Linux Support</p>
                             <span class="job-date">Accessed 13 December 2026</span>
-                            <a href="https://www.linkedin.com/jobs/view/4496719200/"
-                               target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.linkedin.com/jobs/view/4496719200/" target="_blank"
+                                rel="noopener noreferrer">
                                 View LinkedIn Advertisement ↗
                             </a>
                         </div>
@@ -582,13 +727,17 @@
                     <h3>Main Responsibilities</h3>
 
                     <ul class="career-list">
-                        <li>Install, maintain and troubleshoot Linux servers, computing clusters, networking and storage infrastructure.</li>
-                        <li>Monitor system performance, reliability and availability while performing proactive and reactive maintenance.</li>
+                        <li>Install, maintain and troubleshoot Linux servers, computing clusters, networking and storage
+                            infrastructure.</li>
+                        <li>Monitor system performance, reliability and availability while performing proactive and
+                            reactive maintenance.</li>
                         <li>Manage operating systems, kernels, drivers, software packages and system updates.</li>
                         <li>Plan, schedule and deploy Linux operating system patches and security updates.</li>
                         <li>Identify and remediate vulnerabilities discovered through security scanning reports.</li>
-                        <li>Monitor patch compliance, prepare reports and coordinate maintenance activities with other IT teams.</li>
-                        <li>Provide technical support, troubleshoot system failures and improve infrastructure reliability.</li>
+                        <li>Monitor patch compliance, prepare reports and coordinate maintenance activities with other
+                            IT teams.</li>
+                        <li>Provide technical support, troubleshoot system failures and improve infrastructure
+                            reliability.</li>
                     </ul>
                 </div>
 
@@ -664,7 +813,8 @@
                         <h4>Advertisement Requirements</h4>
                         <ul class="career-list">
                             <li>Bachelor's degree in a related field.</li>
-                            <li>Approximately 2–5 years of hands-on experience in Linux administration and IT infrastructure.</li>
+                            <li>Approximately 2–5 years of hands-on experience in Linux administration and IT
+                                infrastructure.</li>
                         </ul>
                     </div>
 
@@ -807,8 +957,8 @@
                             <h4>VISTRA</h4>
                             <p>Application Security Engineer</p>
                             <span class="job-date">Accessed 13 December 2026</span>
-                            <a href="https://www.linkedin.com/jobs/view/4496426895/"
-                               target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.linkedin.com/jobs/view/4496426895/" target="_blank"
+                                rel="noopener noreferrer">
                                 View LinkedIn Advertisement ↗
                             </a>
                         </div>
@@ -820,13 +970,20 @@
                     <h3>Main Responsibilities</h3>
 
                     <ul class="career-list">
-                        <li>Analyse source code to identify security vulnerabilities and promote secure coding standards throughout the software development lifecycle.</li>
-                        <li>Conduct threat modelling to identify potential security risks and design secure application architectures.</li>
-                        <li>Perform Static Application Security Testing (SAST), Dynamic Application Security Testing (DAST) and oversee penetration testing activities.</li>
-                        <li>Evaluate penetration testing reports, prioritise vulnerabilities and collaborate with developers to implement fixes.</li>
-                        <li>Integrate security tools into CI/CD pipelines, including dependency scanning, secrets detection and Infrastructure as Code security checks.</li>
-                        <li>Develop secure coding guidelines and provide security awareness training for engineering teams.</li>
-                        <li>Review cloud infrastructure security, including AWS Lambda, API Gateway, IAM policies and S3 permissions.</li>
+                        <li>Analyse source code to identify security vulnerabilities and promote secure coding standards
+                            throughout the software development lifecycle.</li>
+                        <li>Conduct threat modelling to identify potential security risks and design secure application
+                            architectures.</li>
+                        <li>Perform Static Application Security Testing (SAST), Dynamic Application Security Testing
+                            (DAST) and oversee penetration testing activities.</li>
+                        <li>Evaluate penetration testing reports, prioritise vulnerabilities and collaborate with
+                            developers to implement fixes.</li>
+                        <li>Integrate security tools into CI/CD pipelines, including dependency scanning, secrets
+                            detection and Infrastructure as Code security checks.</li>
+                        <li>Develop secure coding guidelines and provide security awareness training for engineering
+                            teams.</li>
+                        <li>Review cloud infrastructure security, including AWS Lambda, API Gateway, IAM policies and S3
+                            permissions.</li>
                     </ul>
                 </div>
 
@@ -895,8 +1052,10 @@
                     <div class="qualification-box">
                         <h4>Advertisement Requirements</h4>
                         <ul class="career-list">
-                            <li>Bachelor's degree in Computer Science, Cybersecurity or a related field is preferred.</li>
-                            <li>Approximately 6–8 years of experience in application security, secure software development or a related field.</li>
+                            <li>Bachelor's degree in Computer Science, Cybersecurity or a related field is preferred.
+                            </li>
+                            <li>Approximately 6–8 years of experience in application security, secure software
+                                development or a related field.</li>
                         </ul>
                     </div>
 
@@ -1021,130 +1180,135 @@
 
         </section>
 
-<!-- =================================
+        <!-- =================================
      CAREER COMPARISON
 ================================== -->
 
 
-<section class="comparison-section" id="comparison" data-reveal>
-    <div class="section-heading">
-        <span class="section-label">CAREER ANALYSIS</span>
-        <h2>Career Comparison</h2>
-        <p>A comparison of the technical requirements and responsibilities of the three selected careers.</p>
-    </div>
-
-    <div class="comparison-grid">
-
-        <!-- DEVSECOPS -->
-        <article class="comparison-card">
-            <div class="comparison-card-header">
-                <span class="comparison-number">01</span>
-                <h3>DevSecOps Engineer</h3>
-                <p>Development + Operations + Security</p>
+        <section class="comparison-section" id="comparison" data-reveal>
+            <div class="section-heading">
+                <span class="section-label">CAREER ANALYSIS</span>
+                <h2>Career Comparison</h2>
+                <p>A comparison of the technical requirements and responsibilities of the three selected careers.</p>
             </div>
 
-            <div class="comparison-info">
-                <h4><i class="fas fa-code"></i> Career Focus</h4>
-                <p>Integrating security practices throughout the software development and deployment lifecycle.</p>
-            </div>
+            <div class="comparison-grid">
 
-            <div class="comparison-info">
-                <h4>Technical Skills</h4>
-                <div class="comparison-tags">
-                    <span>Python / Java</span>
-                    <span>CI/CD</span>
-                    <span>Docker</span>
-                    <span>Kubernetes</span>
-                    <span>Cloud Platforms</span>
-                    <span>SAST / DAST</span>
-                </div>
-            </div>
+                <!-- DEVSECOPS -->
+                <article class="comparison-card">
+                    <div class="comparison-card-header">
+                        <span class="comparison-number">01</span>
+                        <h3>DevSecOps Engineer</h3>
+                        <p>Development + Operations + Security</p>
+                    </div>
 
-            <div class="comparison-info">
-                <h4>Security Focus</h4>
-                <p>Automated security testing, vulnerability scanning and secure deployment pipelines.</p>
-            </div>
+                    <div class="comparison-info">
+                        <h4><i class="fas fa-code"></i> Career Focus</h4>
+                        <p>Integrating security practices throughout the software development and deployment lifecycle.
+                        </p>
+                    </div>
 
-            <div class="comparison-insight">
-                <h4>My Current Gap</h4>
-                <p>Need to improve knowledge of Docker, Kubernetes, CI/CD pipelines and cloud platforms.</p>
-            </div>
-        </article>
+                    <div class="comparison-info">
+                        <h4>Technical Skills</h4>
+                        <div class="comparison-tags">
+                            <span>Python / Java</span>
+                            <span>CI/CD</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>Cloud Platforms</span>
+                            <span>SAST / DAST</span>
+                        </div>
+                    </div>
 
-        <!-- SYSTEM ADMINISTRATOR -->
-        <article class="comparison-card">
-            <div class="comparison-card-header">
-                <span class="comparison-number">02</span>
-                <h3>System Administrator</h3>
-                <p>Infrastructure + Server Management</p>
-            </div>
+                    <div class="comparison-info">
+                        <h4>Security Focus</h4>
+                        <p>Automated security testing, vulnerability scanning and secure deployment pipelines.</p>
+                    </div>
 
-            <div class="comparison-info">
-                <h4>Career Focus</h4>
-                <p>Maintaining, monitoring and troubleshooting computer systems, servers and IT infrastructure.</p>
-            </div>
+                    <div class="comparison-insight">
+                        <h4>My Current Gap</h4>
+                        <p>Need to improve knowledge of Docker, Kubernetes, CI/CD pipelines and cloud platforms.</p>
+                    </div>
+                </article>
 
-            <div class="comparison-info">
-                <h4>Technical Skills</h4>
-                <div class="comparison-tags">
-                    <span>Linux</span>
-                    <span>Networking</span>
-                    <span>Server Management</span>
-                    <span>Shell Scripting</span>
-                    <span>Ansible</span>
-                    <span>Cloud Platforms</span>
-                </div>
-            </div>
+                <!-- SYSTEM ADMINISTRATOR -->
+                <article class="comparison-card">
+                    <div class="comparison-card-header">
+                        <span class="comparison-number">02</span>
+                        <h3>System Administrator</h3>
+                        <p>Infrastructure + Server Management</p>
+                    </div>
 
-            <div class="comparison-info">
-                <h4>Security Focus</h4>
-                <p>Operating system patching, vulnerability remediation, access control and infrastructure protection.</p>
-            </div>
+                    <div class="comparison-info">
+                        <h4>Career Focus</h4>
+                        <p>Maintaining, monitoring and troubleshooting computer systems, servers and IT infrastructure.
+                        </p>
+                    </div>
 
-            <div class="comparison-insight">
-                <h4>My Current Gap</h4>
-                <p>Need practical experience with Linux administration, server management and networking.</p>
-            </div>
-        </article>
+                    <div class="comparison-info">
+                        <h4>Technical Skills</h4>
+                        <div class="comparison-tags">
+                            <span>Linux</span>
+                            <span>Networking</span>
+                            <span>Server Management</span>
+                            <span>Shell Scripting</span>
+                            <span>Ansible</span>
+                            <span>Cloud Platforms</span>
+                        </div>
+                    </div>
 
-        <!-- APPLICATION SECURITY -->
-        <article class="comparison-card">
-            <div class="comparison-card-header">
-                <span class="comparison-number">03</span>
-                <h3>Application Security Engineer</h3>
-                <p>Software Development + Security</p>
-            </div>
+                    <div class="comparison-info">
+                        <h4>Security Focus</h4>
+                        <p>Operating system patching, vulnerability remediation, access control and infrastructure
+                            protection.</p>
+                    </div>
 
-            <div class="comparison-info">
-                <h4>Career Focus</h4>
-                <p>Identifying and preventing security vulnerabilities in software applications throughout the SDLC.</p>
-            </div>
+                    <div class="comparison-insight">
+                        <h4>My Current Gap</h4>
+                        <p>Need practical experience with Linux administration, server management and networking.</p>
+                    </div>
+                </article>
 
-            <div class="comparison-info">
-                <h4>Technical Skills</h4>
-                <div class="comparison-tags">
-                    <span>Java / Python</span>
-                    <span>OWASP Top 10</span>
-                    <span>SAST / DAST</span>
-                    <span>Penetration Testing</span>
-                    <span>AWS Security</span>
-                    <span>Threat Modelling</span>
-                </div>
-            </div>
+                <!-- APPLICATION SECURITY -->
+                <article class="comparison-card">
+                    <div class="comparison-card-header">
+                        <span class="comparison-number">03</span>
+                        <h3>Application Security Engineer</h3>
+                        <p>Software Development + Security</p>
+                    </div>
 
-            <div class="comparison-info">
-                <h4>Security Focus</h4>
-                <p>Secure coding, application vulnerability assessment, threat modelling and security testing.</p>
-            </div>
+                    <div class="comparison-info">
+                        <h4>Career Focus</h4>
+                        <p>Identifying and preventing security vulnerabilities in software applications throughout the
+                            SDLC.</p>
+                    </div>
 
-            <div class="comparison-insight">
-                <h4>My Current Gap</h4>
-                <p>Need to strengthen secure coding, penetration testing and application security knowledge.</p>
-            </div>
-        </article>
+                    <div class="comparison-info">
+                        <h4>Technical Skills</h4>
+                        <div class="comparison-tags">
+                            <span>Java / Python</span>
+                            <span>OWASP Top 10</span>
+                            <span>SAST / DAST</span>
+                            <span>Penetration Testing</span>
+                            <span>AWS Security</span>
+                            <span>Threat Modelling</span>
+                        </div>
+                    </div>
 
-    </div>
-</section>
+                    <div class="comparison-info">
+                        <h4>Security Focus</h4>
+                        <p>Secure coding, application vulnerability assessment, threat modelling and security testing.
+                        </p>
+                    </div>
+
+                    <div class="comparison-insight">
+                        <h4>My Current Gap</h4>
+                        <p>Need to strengthen secure coding, penetration testing and application security knowledge.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
 
         <!-- OVERALL REFLECTION -->
         <section class="section overall-reflection" id="reflection">
@@ -1245,36 +1409,36 @@
                 <ol>
                     <li>
                         Tech Mahindra. (2026). DevSecOps Engineer.
-                        <a href="https://www.linkedin.com/jobs/view/4491493493/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+                        <a href="https://www.linkedin.com/jobs/view/4491493493/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>.
                         Accessed 13 December 2026.
                     </li>
 
                     <li>
                         Accenture Southeast Asia. (2026). DevSecOps job advertisement.
-                        <a href="https://www.linkedin.com/jobs/view/4486704310/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+                        <a href="https://www.linkedin.com/jobs/view/4486704310/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>.
                         Accessed 13 December 2026.
                     </li>
 
                     <li>
                         DUG. (2026). System Administrator (HPC).
-                        <a href="https://www.linkedin.com/jobs/view/4492822153/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+                        <a href="https://www.linkedin.com/jobs/view/4492822153/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>.
                         Accessed 13 December 2026.
                     </li>
 
                     <li>
                         Linux Patch Management Support. (2026).
-                        <a href="https://www.linkedin.com/jobs/view/4496719200/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+                        <a href="https://www.linkedin.com/jobs/view/4496719200/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>.
                         Accessed 13 December 2026.
                     </li>
 
                     <li>
                         VISTRA. (2026). Application Security Engineer.
-                        <a href="https://www.linkedin.com/jobs/view/4496426895/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+                        <a href="https://www.linkedin.com/jobs/view/4496426895/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>.
                         Accessed 13 December 2026.
                     </li>
                 </ol>
@@ -1287,33 +1451,33 @@
                 <ol>
                     <li>
                         Wiz Academy. What is a DevSecOps Engineer?
-                        <a href="https://www.wiz.io/academy/cloud-careers/what-is-a-devsecops-engineer"
-                           target="_blank" rel="noopener noreferrer">Read resource</a>.
+                        <a href="https://www.wiz.io/academy/cloud-careers/what-is-a-devsecops-engineer" target="_blank"
+                            rel="noopener noreferrer">Read resource</a>.
                     </li>
 
                     <li>
                         Coursera. DevSecOps.
-                        <a href="https://www.coursera.org/articles/devsecops"
-                           target="_blank" rel="noopener noreferrer">Read resource</a>.
+                        <a href="https://www.coursera.org/articles/devsecops" target="_blank"
+                            rel="noopener noreferrer">Read resource</a>.
                     </li>
 
                     <li>
                         Red Hat. Job Levels.
-                        <a href="https://www.redhat.com/en/blog/job-levels"
-                           target="_blank" rel="noopener noreferrer">Read resource</a>.
+                        <a href="https://www.redhat.com/en/blog/job-levels" target="_blank"
+                            rel="noopener noreferrer">Read resource</a>.
                     </li>
 
                     <li>
                         Red Hat. How to Earn a Promotion as a Sysadmin.
-                        <a href="https://www.redhat.com/en/blog/how-earn-promotion-sysadmin"
-                           target="_blank" rel="noopener noreferrer">Read resource</a>.
+                        <a href="https://www.redhat.com/en/blog/how-earn-promotion-sysadmin" target="_blank"
+                            rel="noopener noreferrer">Read resource</a>.
                     </li>
 
                     <li>
                         Wiz Academy. AppSec Engineers: Responsibilities,
                         Salary and Career Progression.
-                        <a href="https://www.wiz.io/academy/application-security/appsec-engineers"
-                           target="_blank" rel="noopener noreferrer">Read resource</a>.
+                        <a href="https://www.wiz.io/academy/application-security/appsec-engineers" target="_blank"
+                            rel="noopener noreferrer">Read resource</a>.
                     </li>
                 </ol>
             </div>
@@ -1334,4 +1498,5 @@
     <script src="js/main.js"></script>
 
 </body>
+
 </html>

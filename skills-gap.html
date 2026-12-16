@@ -1,107 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
 
-<!-- GLOBAL NAVIGATION -->
-<header class="header" id="top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="An analysis of my current skills, required DevSecOps competencies, identified skill gaps and areas for professional development.">
+    <title>Skills & Gap | Ilman Wafi</title>
 
-    <nav class="navbar">
+    <link rel="stylesheet" href="css/style.css">
+</head>
 
-        <a href="index.html" class="logo">
-            IW<span>.</span>
-        </a>
+<body>
+    <!-- GLOBAL NAVIGATION -->
+    <header class="header" id="top">
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <nav class="navbar">
 
-        <ul class="nav-links" id="navLinks">
+            <a href="index.html" class="logo">
+                IW<span>.</span>
+            </a>
 
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-            <!-- Career Exploration Dropdown -->
-            <li class="has-drawer">
+            <ul class="nav-links" id="navLinks">
 
-                <a href="career-exploration.html"
-                   id="careerDrawerTrigger"
-                   aria-haspopup="true"
-                   aria-expanded="false">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-                    Career Exploration
-                    <span class="drawer-arrow">⌄</span>
+                <!-- Career Exploration Dropdown -->
+                <li class="has-drawer">
 
-                </a>
+                    <a href="career-exploration.html" id="careerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
 
-                <aside class="section-drawer"
-                       id="careerDrawer"
-                       aria-hidden="true">
+                        Career Exploration
+                        <span class="drawer-arrow">⌄</span>
 
-                    <div class="drawer-header">
-                        <span class="section-label">QUICK NAVIGATION</span>
-                        <h2>Career Exploration</h2>
-                    </div>
+                    </a>
 
-                    <nav class="drawer-links"
-                         aria-label="Career exploration sections">
+                    <aside class="section-drawer" id="careerDrawer" aria-hidden="true">
 
-                        <a href="career-exploration.html#overview">
-                            <span>01</span> Career Overview
-                        </a>
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Career Exploration</h2>
+                        </div>
 
-                        <a href="career-exploration.html#careers">
-                            <span>02</span> Explore Career Paths
-                        </a>
+                        <nav class="drawer-links" aria-label="Career exploration sections">
 
-                        <a href="career-exploration.html#devsecops">
-                            <span>03</span> DevSecOps Engineer
-                        </a>
+                            <a href="career-exploration.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
 
-                        <a href="career-exploration.html#sysadmin">
-                            <span>04</span> System Administrator
-                        </a>
+                            <a href="career-exploration.html#careers">
+                                <span>02</span> Explore Career Paths
+                            </a>
 
-                        <a href="career-exploration.html#appsec">
-                            <span>05</span> Application Security Engineer
-                        </a>
+                            <a href="career-exploration.html#devsecops">
+                                <span>03</span> DevSecOps Engineer
+                            </a>
 
-                        <a href="career-exploration.html#comparison">
-                            <span>06</span> Career Comparison
-                        </a>
+                            <a href="career-exploration.html#sysadmin">
+                                <span>04</span> System Administrator
+                            </a>
 
-                        <a href="career-exploration.html#reflection">
-                            <span>07</span> Personal Reflection
-                        </a>
+                            <a href="career-exploration.html#appsec">
+                                <span>05</span> Application Security Engineer
+                            </a>
 
-                        <a href="career-exploration.html#references">
-                            <span>08</span> Research References
-                        </a>
+                            <a href="career-exploration.html#comparison">
+                                <span>06</span> Career Comparison
+                            </a>
 
-                    </nav>
+                            <a href="career-exploration.html#reflection">
+                                <span>07</span> Personal Reflection
+                            </a>
 
-                </aside>
+                            <a href="career-exploration.html#references">
+                                <span>08</span> Research References
+                            </a>
 
-            </li>
+                        </nav>
 
-            <li><a href="selected-career.html">Selected Career</a></li>
+                    </aside>
 
-            <li><a href="future-prospects.html">Future Prospects</a></li>
+                </li>
 
-            <li><a href="skills-gap.html" class="active">Skills & Gaps</a></li>
 
-            <li><a href="development-plan.html">Development Plan</a></li>
+                <!-- Selected Career Drawer -->
+                <li class="has-drawer">
+                    <a href="selected-career.html" id="selectedCareerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+                        Selected Career
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
 
-            <li><a href="reflection.html">Reflection</a></li>
+                    <aside class="section-drawer" id="selectedCareerDrawer" aria-hidden="true">
 
-            <li><a href="evidence.html">Evidence</a></li>
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Selected Career</h2>
+                        </div>
 
-        </ul>
+                        <nav class="drawer-links" aria-label="Selected career sections">
+                            <a href="selected-career.html#overview">Overview</a>
+                            <a href="selected-career.html#motivation">Career Motivation</a>
+                            <a href="selected-career.html#responsibilities">Responsibilities</a>
+                            <a href="selected-career.html#competencies">Required Competencies</a>
+                            <a href="selected-career.html#technologies">Technologies</a>
+                            <a href="selected-career.html#readiness">Career Readiness</a>
+                            <a href="selected-career.html#preparation">Preparation</a>
+                            <a href="selected-career.html#vision">Future Vision</a>
+                        </nav>
+                    </aside>
+                </li>
+                <!-- Future Prospects Drawer -->
+                <li class="has-drawer">
+                    <a href="future-prospects.html" id="futureProspectsDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
 
-    </nav>
+                        Future Prospects
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
 
-</header>
+                    <aside class="section-drawer" id="futureProspectsDrawer" aria-hidden="true">
 
-<!-- Drawer Overlay -->
-<div class="drawer-overlay" id="drawerOverlay"></div>
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Future Prospects</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Future prospects sections">
+                            <a href="future-prospects.html#overview">Overview</a>
+                            <a href="future-prospects.html#career-opportunities">Career Opportunities</a>
+                            <a href="future-prospects.html#industry-trends">Industry Trends</a>
+                            <a href="future-prospects.html#future-outlook">Future Outlook</a>
+                        </nav>
+
+                    </aside>
+                </li>
+
+                <!-- Development Plan Drawer -->
+                <li class="has-drawer">
+                    <a href="development-plan.html" id="developmentPlanDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Development Plan
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="developmentPlanDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Development Plan</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Development plan sections">
+                            <a href="development-plan.html#overview">Overview</a>
+                            <a href="development-plan.html#short-term">Short-Term Goals</a>
+                            <a href="development-plan.html#medium-term">Medium-Term Goals</a>
+                            <a href="development-plan.html#long-term">Long-Term Goals</a>
+                            <a href="development-plan.html#action-plan">Action Plan</a>
+                            <a href="development-plan.html#timeline">Development Timeline</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Reflection Drawer-->
+                <li class="has-drawer">
+                    <a href="reflection.html" id="reflectionDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Reflection
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="reflectionDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Reflection</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Reflection sections">
+                            <a href="reflection.html#overview">Overview</a>
+                            <a href="reflection.html#learning-experience">Learning Experience</a>
+                            <a href="reflection.html#challenges">Challenges Faced</a>
+                            <a href="reflection.html#personal-growth">Personal Growth</a>
+                            <a href="reflection.html#future-improvement">Future Improvement</a>
+                            <a href="reflection.html#conclusion">Conclusion</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Evidence Drawer-->
+                <li class="has-drawer">
+                    <a href="evidence.html" id="evidenceDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Evidence
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="evidenceDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Evidence</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Evidence sections">
+                            <a href="evidence.html#overview">Overview</a>
+                            <a href="evidence.html#certificates">Certificates</a>
+                            <a href="evidence.html#projects">Projects</a>
+                            <a href="evidence.html#activities">Activities</a>
+                            <a href="evidence.html#achievements">Achievements</a>
+                        </nav>
+
+                    </aside>
+                </li>
+
+
+                <li class="has-drawer">
+
+                    <a href="skills-gap.html" id="skillsDrawerTrigger" class="active" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Skills & Gaps
+                        <span class="drawer-arrow">⌄</span>
+
+                    </a>
+
+                    <aside class="section-drawer" id="skillsDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Skills & Gaps</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Skills and gaps sections">
+
+                            <a href="skills-gap.html#overview">
+                                <span>01</span> Overview
+                            </a>
+
+                            <a href="skills-gap.html#current-skills">
+                                <span>02</span> My Current Skills
+                            </a>
+
+                            <a href="skills-gap.html#required-skills">
+                                <span>03</span> Required Skills
+                            </a>
+
+                            <a href="skills-gap.html#skills-analysis">
+                                <span>04</span> Skills Gap Analysis
+                            </a>
+
+                            <a href="skills-gap.html#improvement">
+                                <span>05</span> Areas for Improvement
+                            </a>
+
+                        </nav>
+
+                    </aside>
+
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- OVERVIEW -->
+        <section class="skills-hero" id="overview" data-reveal>
+
+            <div class="skills-hero-content">
+                <span class="section-label">CAREER DEVELOPMENT</span>
+
+                <h1>Skills <span>& Gaps</span></h1>
+
+                <p>
+                    Evaluating my current abilities against the skills required
+                    for a future career in DevSecOps.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CURRENT SKILLS -->
+        <section class="skills-section" id="current-skills" data-reveal>
+
+            <div class="skills-section-heading">
+                <span class="section-label">SELF-ASSESSMENT</span>
+                <h2>My Current Skills</h2>
+                <p>
+                    Through my Computer Science studies, I have developed
+                    fundamental technical and personal skills that provide
+                    a foundation for my future career in DevSecOps.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>
+                        Basic knowledge of programming concepts using
+                        C++ and Java.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>
+                        Experience with HTML, CSS, JavaScript and PHP
+                        for developing basic web applications.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Database Management</h3>
+                    <p>
+                        Basic experience using MySQL and Firebase
+                        to manage application data.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Software Development</h3>
+                    <p>
+                        Understanding of software development processes,
+                        system design and application development.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Problem-Solving</h3>
+                    <p>
+                        Ability to identify programming issues,
+                        troubleshoot errors and develop solutions.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Teamwork and Communication</h3>
+                    <p>
+                        Experience collaborating with team members
+                        and completing academic projects.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REQUIRED SKILLS -->
+        <section class="skills-section" id="required-skills" data-reveal>
+
+            <div class="skills-section-heading">
+                <span class="section-label">INDUSTRY REQUIREMENTS</span>
+                <h2>Skills Required for DevSecOps</h2>
+                <p>
+                    A DevSecOps Engineer requires technical and security
+                    competencies to integrate security throughout the
+                    software development lifecycle.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Programming and Scripting</h3>
+                    <p>
+                        Knowledge of Python, Bash and other scripting
+                        languages for automation.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Cloud Computing</h3>
+                    <p>
+                        Understanding of cloud platforms, infrastructure
+                        and cloud security principles.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Cybersecurity</h3>
+                    <p>
+                        Knowledge of security principles, vulnerability
+                        assessment and threat detection.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CI/CD and Automation</h3>
+                    <p>
+                        Ability to work with continuous integration,
+                        continuous delivery and automated pipelines.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Containerisation</h3>
+                    <p>
+                        Understanding of Docker and container
+                        orchestration technologies such as Kubernetes.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Version Control</h3>
+                    <p>
+                        Ability to manage source code using Git
+                        and collaborate through GitHub.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS GAP ANALYSIS -->
+        <section class="skills-section" id="skills-analysis" data-reveal>
+
+            <div class="skills-section-heading">
+                <span class="section-label">GAP IDENTIFICATION</span>
+                <h2>Skills Gap Analysis</h2>
+                <p>
+                    Comparing my current abilities with industry expectations
+                    helps identify the areas that require further learning
+                    and development.
+                </p>
+            </div>
+
+            <div class="skills-analysis-table">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Skill Area</th>
+                            <th>Current Level</th>
+                            <th>Required Level</th>
+                            <th>Identified Gap</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Programming</td>
+                            <td>Basic</td>
+                            <td>Intermediate</td>
+                            <td>More scripting and practical experience</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cloud Computing</td>
+                            <td>Beginner</td>
+                            <td>Intermediate</td>
+                            <td>Cloud infrastructure and security knowledge</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cybersecurity</td>
+                            <td>Basic</td>
+                            <td>Intermediate</td>
+                            <td>Practical security testing and threat analysis</td>
+                        </tr>
+
+                        <tr>
+                            <td>CI/CD and Automation</td>
+                            <td>Beginner</td>
+                            <td>Intermediate</td>
+                            <td>Pipeline configuration and automation</td>
+                        </tr>
+
+                        <tr>
+                            <td>Containerisation</td>
+                            <td>Beginner</td>
+                            <td>Intermediate</td>
+                            <td>Docker and Kubernetes experience</td>
+                        </tr>
+
+                        <tr>
+                            <td>Version Control</td>
+                            <td>Beginner</td>
+                            <td>Intermediate</td>
+                            <td>Practical Git and GitHub collaboration</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- AREAS FOR IMPROVEMENT -->
+        <section class="skills-section" id="improvement" data-reveal>
+
+            <div class="skills-section-heading">
+                <span class="section-label">PERSONAL DEVELOPMENT</span>
+                <h2>Areas for Improvement</h2>
+                <p>
+                    Based on the identified gaps, several areas require
+                    continuous improvement to prepare for a future
+                    DevSecOps career.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <h3>Strengthen Programming Skills</h3>
+                    <p>
+                        Practise Python and Bash scripting to improve
+                        automation and problem-solving abilities.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Learn Cloud Technologies</h3>
+                    <p>
+                        Gain practical experience with cloud platforms
+                        and understand cloud infrastructure security.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Develop Cybersecurity Knowledge</h3>
+                    <p>
+                        Study application security, vulnerability
+                        assessment and security testing techniques.
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Practise DevOps Tools</h3>
+                    <p>
+                        Explore Git, GitHub, Docker and CI/CD tools
+                        through practical projects.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONCLUSION -->
+        <section class="skills-conclusion" data-reveal>
+
+            <h2>Moving Towards My Career Goal</h2>
+
+            <p>
+                Identifying my current skills and development gaps provides
+                a clearer direction for my professional growth. By continuously
+                improving my programming, cloud computing, cybersecurity and
+                automation skills, I can gradually prepare myself for a career
+                as a DevSecOps Engineer.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Drawer Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

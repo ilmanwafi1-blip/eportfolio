@@ -7,47 +7,56 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 1. SCROLL REVEAL ANIMATION
 
-    const revealElements = document.querySelectorAll("[data-reveal]");
+// =================================
+// 1. SCROLL REVEAL ANIMATION
+// =================================
 
-    if ("IntersectionObserver" in window) {
+const revealElements = document.querySelectorAll("[data-reveal]");
 
-        revealElements.forEach((element) => {
-            element.classList.add("js-reveal");
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                // Show element when it enters the screen
+                entry.target.classList.add("revealed");
+
+            } else {
+
+                // Hide element when it leaves the screen
+                entry.target.classList.remove("revealed");
+
+            }
+
         });
 
-        const observer = new IntersectionObserver((entries, observer) => {
+    }, {
+        threshold: 0.15
+    });
 
-            entries.forEach((entry) => {
+    revealElements.forEach((element) => {
 
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("revealed");
-                    observer.unobserve(entry.target);
-                }
+        element.classList.add("js-reveal");
+        observer.observe(element);
 
-            });
+    });
 
-        }, {
-            threshold: 0.05
-        });
+} else {
 
-        revealElements.forEach((element) => {
-            observer.observe(element);
-        });
+    // Fallback for browsers without IntersectionObserver
+    revealElements.forEach((element) => {
+        element.classList.add("revealed");
+    });
 
-    } else {
-
-        revealElements.forEach((element) => {
-            element.classList.add("revealed");
-        });
-
-    }
-
+}
 
     // 2. MOBILE NAVIGATION
 
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
-    const careerTrigger = document.getElementById("careerDrawerTrigger");
 
     if (menuToggle && navLinks) {
 
@@ -64,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
             link.addEventListener("click", () => {
 
                 // Keep navigation open when Career Exploration is tapped
-                if (link === careerTrigger) {
+                if (link.closest(".has-drawer")) {
                     return;
                 }
 
@@ -112,87 +121,184 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 
-    // 4. CAREER EXPLORATION DRAWER
+    
 
-    const careerDrawer = document.getElementById("careerDrawer");
-    const drawerOverlay = document.getElementById("drawerOverlay");
 
-    if (careerTrigger && careerDrawer && drawerOverlay) {
+// =================================
+// GLOBAL NAVIGATION DRAWER SYSTEM
+// =================================
 
-        const isMobile = window.matchMedia("(hover: none)").matches;
-        const drawerParent = careerTrigger.closest(".has-drawer");
+const drawerOverlay = document.getElementById("drawerOverlay");
+const drawerParents = document.querySelectorAll(".has-drawer");
 
-        let drawerCloseTimer;
+const isMobile = () => window.innerWidth <= 850;
 
-        function openCareerDrawer() {
+// Delay before closing a drawer
+let drawerCloseTimer = null;
 
-            clearTimeout(drawerCloseTimer);
+function cancelDrawerClose() {
+    clearTimeout(drawerCloseTimer);
+}
 
-            careerDrawer.classList.add("active");
-            drawerOverlay.classList.add("active");
+function scheduleDrawerClose() {
+    cancelDrawerClose();
 
-            careerDrawer.setAttribute("aria-hidden", "false");
-            careerTrigger.setAttribute("aria-expanded", "true");
+    drawerCloseTimer = setTimeout(() => {
+        closeAllDrawers();
+    }, 500);
+}
+
+
+// OPEN DRAWER
+function openDrawer(parent) {
+  cancelDrawerClose();
+
+    const trigger = parent.querySelector(":scope > a");
+    const drawer = parent.querySelector(".section-drawer");
+
+    if (!trigger || !drawer || !drawerOverlay) {
+        console.error("Invalid drawer structure:", parent);
+        return;
+    }
+
+    // Close other drawers
+    closeAllDrawers();
+
+    // Check whether the drawer would exceed the right screen edge
+    if (!isMobile()) {
+
+        const parentPosition = parent.getBoundingClientRect();
+        const drawerWidth = drawer.offsetWidth;
+
+        const exceedsScreen =
+            parentPosition.left + drawerWidth > window.innerWidth - 20;
+
+        parent.classList.toggle("drawer-align-right", exceedsScreen);
+
+    }
+
+    parent.classList.add("drawer-active");
+    drawer.classList.add("is-open");
+
+    trigger.setAttribute("aria-expanded", "true");
+    drawer.setAttribute("aria-hidden", "false");
+
+    drawerOverlay.classList.add("is-open");
+
+}
+
+
+// CLOSE ALL DRAWERS
+function closeAllDrawers() {
+
+    drawerParents.forEach((parent) => {
+
+        const trigger = parent.querySelector(":scope > a");
+        const drawer = parent.querySelector(".section-drawer");
+
+        parent.classList.remove("drawer-active");
+        parent.classList.remove("drawer-align-right");
+
+        if (drawer) {
+            drawer.classList.remove("is-open");
+            drawer.setAttribute("aria-hidden", "true");
+        }
+
+        if (trigger) {
+            trigger.setAttribute("aria-expanded", "false");
+        }
+
+    });
+
+    if (drawerOverlay) {
+        drawerOverlay.classList.remove("is-open");
+    }
+
+}
+
+
+// REGISTER ALL DRAWERS
+drawerParents.forEach((parent) => {
+
+    const trigger = parent.querySelector(":scope > a");
+
+    if (!trigger || !parent.querySelector(".section-drawer")) {
+        console.error("Missing drawer elements:", parent);
+        return;
+    }
+
+    // DESKTOP: Hover to open
+parent.addEventListener("mouseenter", () => {
+
+    if (!isMobile()) {
+        cancelDrawerClose();
+        openDrawer(parent);
+    }
+
+});
+
+parent.addEventListener("mouseleave", () => {
+
+    if (!isMobile()) {
+        scheduleDrawerClose();
+    }
+
+});
+
+// Keep drawer open while cursor is inside it
+const drawer = parent.querySelector(".section-drawer");
+
+drawer.addEventListener("mouseenter", () => {
+
+    if (!isMobile()) {
+        cancelDrawerClose();
+    }
+
+});
+
+drawer.addEventListener("mouseleave", () => {
+
+    if (!isMobile()) {
+        scheduleDrawerClose();
+    }
+
+});
+
+    // MOBILE: Tap to open or close
+    trigger.addEventListener("click", (event) => {
+
+        if (isMobile()) {
+
+            event.preventDefault();
+
+            if (parent.classList.contains("drawer-active")) {
+                closeAllDrawers();
+            } else {
+                openDrawer(parent);
+            }
 
         }
 
-        function closeCareerDrawer() {
+    });
 
-            clearTimeout(drawerCloseTimer);
-
-            careerDrawer.classList.remove("active");
-            drawerOverlay.classList.remove("active");
-
-            careerDrawer.setAttribute("aria-hidden", "true");
-            careerTrigger.setAttribute("aria-expanded", "false");
-
-        }
-
-        function scheduleClose() {
-
-            clearTimeout(drawerCloseTimer);
-
-            drawerCloseTimer = setTimeout(() => {
-                closeCareerDrawer();
-            }, 250);
-
-        }
+});
 
 
-        // DESKTOP: Hover interaction
-
-        if (!isMobile && drawerParent) {
-
-            drawerParent.addEventListener("mouseenter", openCareerDrawer);
-            drawerParent.addEventListener("mouseleave", scheduleClose);
-
-        }
+// CLOSE WHEN OVERLAY IS CLICKED
+if (drawerOverlay) {
+    drawerOverlay.addEventListener("click", closeAllDrawers);
+}
 
 
-        // MOBILE: Tap interaction
+// CLOSE AFTER SELECTING A DRAWER LINK
+document.querySelectorAll(".section-drawer .drawer-links a")
+.forEach((link) => {
 
-        if (isMobile) {
+    link.addEventListener("click", () => {
 
-            careerTrigger.addEventListener("click", (event) => {
+        closeAllDrawers();
 
-                event.preventDefault();
-
-                if (careerDrawer.classList.contains("active")) {
-                    closeCareerDrawer();
-                } else {
-                    openCareerDrawer();
-                }
-
-            });
-
-        }
-
-
-        // Close when clicking overlay
-
-        drawerOverlay.addEventListener("click", () => {
-
-            closeCareerDrawer();
+        if (isMobile()) {
 
             if (navLinks) {
                 navLinks.classList.remove("open");
@@ -202,40 +308,24 @@ document.addEventListener("DOMContentLoaded", () => {
                 menuToggle.setAttribute("aria-expanded", "false");
             }
 
-        });
+        }
+
+    });
+
+});
 
 
-        // Close after selecting a drawer link
+// CLOSE WITH ESCAPE
+document.addEventListener("keydown", (event) => {
 
-        careerDrawer.querySelectorAll("a").forEach((link) => {
-
-            link.addEventListener("click", () => {
-
-                closeCareerDrawer();
-
-                if (navLinks) {
-                    navLinks.classList.remove("open");
-                }
-
-                if (menuToggle) {
-                    menuToggle.setAttribute("aria-expanded", "false");
-                }
-
-            });
-
-        });
-
-
-        // Close when pressing Escape
-
-        document.addEventListener("keydown", (event) => {
-
-            if (event.key === "Escape") {
-                closeCareerDrawer();
-            }
-
-        });
-
+    if (event.key === "Escape") {
+        closeAllDrawers();
     }
+
+});
+
+
+// RESET DRAWERS WHEN SCREEN SIZE CHANGES
+window.addEventListener("resize", closeAllDrawers);
 
 });

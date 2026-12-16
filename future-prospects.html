@@ -1,107 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
 
-<!-- GLOBAL NAVIGATION -->
-<header class="header" id="top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore future career opportunities, industry trends and professional growth in DevSecOps.">
+    <title>Future Prospects | Ilman Wafi</title>
 
-    <nav class="navbar">
+    <link rel="stylesheet" href="css/style.css">
+</head>
 
-        <a href="index.html" class="logo">
-            IW<span>.</span>
-        </a>
+<body>
+    <!-- GLOBAL NAVIGATION -->
+    <header class="header" id="top">
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+        <nav class="navbar">
 
-        <ul class="nav-links" id="navLinks">
+            <a href="index.html" class="logo">
+                IW<span>.</span>
+            </a>
 
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-            <!-- Career Exploration Dropdown -->
-            <li class="has-drawer">
+            <ul class="nav-links" id="navLinks">
 
-                <a href="career-exploration.html"
-                   id="careerDrawerTrigger"
-                   aria-haspopup="true"
-                   aria-expanded="false">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-                    Career Exploration
-                    <span class="drawer-arrow">⌄</span>
+                <!-- Career Exploration Dropdown -->
+                <li class="has-drawer">
 
+                    <a href="career-exploration.html" id="careerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Career Exploration
+                        <span class="drawer-arrow">⌄</span>
+
+                    </a>
+
+                    <aside class="section-drawer" id="careerDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Career Exploration</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Career exploration sections">
+
+                            <a href="career-exploration.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
+
+                            <a href="career-exploration.html#careers">
+                                <span>02</span> Explore Career Paths
+                            </a>
+
+                            <a href="career-exploration.html#devsecops">
+                                <span>03</span> DevSecOps Engineer
+                            </a>
+
+                            <a href="career-exploration.html#sysadmin">
+                                <span>04</span> System Administrator
+                            </a>
+
+                            <a href="career-exploration.html#appsec">
+                                <span>05</span> Application Security Engineer
+                            </a>
+
+                            <a href="career-exploration.html#comparison">
+                                <span>06</span> Career Comparison
+                            </a>
+
+                            <a href="career-exploration.html#reflection">
+                                <span>07</span> Personal Reflection
+                            </a>
+
+                            <a href="career-exploration.html#references">
+                                <span>08</span> Research References
+                            </a>
+
+                        </nav>
+
+                    </aside>
+
+                </li>
+                <!-- Selected Career Drawer -->
+                <li class="has-drawer">
+                    <a href="selected-career.html" id="selectedCareerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+                        Selected Career
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="selectedCareerDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Selected Career</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Selected career sections">
+                            <a href="selected-career.html#overview">Overview</a>
+                            <a href="selected-career.html#motivation">Career Motivation</a>
+                            <a href="selected-career.html#responsibilities">Responsibilities</a>
+                            <a href="selected-career.html#competencies">Required Competencies</a>
+                            <a href="selected-career.html#technologies">Technologies</a>
+                            <a href="selected-career.html#readiness">Career Readiness</a>
+                            <a href="selected-career.html#preparation">Preparation</a>
+                            <a href="selected-career.html#vision">Future Vision</a>
+                        </nav>
+                    </aside>
+                </li>
+
+                <!-- Future Prospects Drawer -->
+                <li class="has-drawer">
+
+                    <a href="future-prospects.html" id="futureProspectsDrawerTrigger" class="active"
+                        aria-haspopup="true" aria-expanded="false">
+
+                        Future Prospects
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="futureProspectsDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Future Prospects</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Future prospects sections">
+
+                            <a href="future-prospects.html#overview">Overview</a>
+                            <a href="future-prospects.html#career-opportunities">Career Opportunities</a>
+                            <a href="future-prospects.html#industry-trends">Industry Trends</a>
+                            <a href="future-prospects.html#future-outlook">Future Outlook</a>
+                            <a href="future-prospects.html#conclusion">Conclusion</a>
+                            <a href="future-prospects.html#references">References</a>
+
+                        </nav>
+
+                    </aside>
+                </li>
+
+
+                <!-- Skills & Gaps Drawer -->
+                <li class="has-drawer">
+                    <a href="skills-gap.html" id="skillsGapDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Skills & Gaps
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="skillsGapDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Skills & Gaps</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Skills and gaps sections">
+                            <a href="skills-gap.html#overview">Overview</a>
+                            <a href="skills-gap.html#current-skills">Current Skills</a>
+                            <a href="skills-gap.html#required-skills">Required Skills</a>
+                            <a href="skills-gap.html#skills-gap">Skills Gap Analysis</a>
+                            <a href="skills-gap.html#improvement">Areas for Improvement</a>
+                        </nav>
+                    </aside>
+                </li>
+
+                <!-- Development Plan Drawer -->
+                <li class="has-drawer">
+                    <a href="development-plan.html" id="developmentPlanDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Development Plan
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="developmentPlanDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Development Plan</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Development plan sections">
+                            <a href="development-plan.html#overview">Overview</a>
+                            <a href="development-plan.html#short-term">Short-Term Goals</a>
+                            <a href="development-plan.html#medium-term">Medium-Term Goals</a>
+                            <a href="development-plan.html#long-term">Long-Term Goals</a>
+                            <a href="development-plan.html#action-plan">Action Plan</a>
+                            <a href="development-plan.html#timeline">Development Timeline</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Reflection Drawer-->
+                <li class="has-drawer">
+                    <a href="reflection.html" id="reflectionDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Reflection
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="reflectionDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Reflection</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Reflection sections">
+                            <a href="reflection.html#overview">Overview</a>
+                            <a href="reflection.html#learning-experience">Learning Experience</a>
+                            <a href="reflection.html#challenges">Challenges Faced</a>
+                            <a href="reflection.html#personal-growth">Personal Growth</a>
+                            <a href="reflection.html#future-improvement">Future Improvement</a>
+                            <a href="reflection.html#conclusion">Conclusion</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Evidence Drawer-->
+                <li class="has-drawer">
+                    <a href="evidence.html" id="evidenceDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Evidence
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="evidenceDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Evidence</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Evidence sections">
+                            <a href="evidence.html#overview">Overview</a>
+                            <a href="evidence.html#certificates">Certificates</a>
+                            <a href="evidence.html#projects">Projects</a>
+                            <a href="evidence.html#activities">Activities</a>
+                            <a href="evidence.html#achievements">Achievements</a>
+                        </nav>
+
+                    </aside>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Drawer Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main class="future-page">
+
+        <!-- HERO SECTION -->
+        <section class="future-hero" id="overview" data-reveal>
+
+            <div class="future-hero-content">
+                <span class="section-label">CAREER DEVELOPMENT</span>
+
+                <h1>Future <span>Prospects</span></h1>
+
+                <p>
+                    Exploring future opportunities, emerging technologies,
+                    and professional growth in the field of DevSecOps.
+                </p>
+
+                <a href="#career-opportunities" class="future-hero-btn">
+                    Explore Opportunities
+                    <span>↓</span>
                 </a>
+            </div>
 
-                <aside class="section-drawer"
-                       id="careerDrawer"
-                       aria-hidden="true">
+            <div class="future-hero-card">
+                <span class="future-card-label">SELECTED CAREER</span>
 
-                    <div class="drawer-header">
-                        <span class="section-label">QUICK NAVIGATION</span>
-                        <h2>Career Exploration</h2>
+                <h2>DevSecOps Engineer</h2>
+
+                <p>
+                    Integrating software development, cybersecurity,
+                    and IT operations to build secure applications.
+                </p>
+
+                <div class="future-tags">
+                    <span>Development</span>
+                    <span>Security</span>
+                    <span>Operations</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CAREER OPPORTUNITIES -->
+        <section class="future-section" id="career-opportunities" data-reveal>
+
+            <div class="future-section-heading">
+                <span class="section-label">01 / OPPORTUNITIES</span>
+                <h2>Career <span>Opportunities</span></h2>
+
+                <p>
+                    DevSecOps knowledge can lead to several career opportunities
+                    across software development, cloud computing, and cybersecurity.
+                </p>
+            </div>
+
+            <div class="future-opportunity-grid">
+
+                <article class="future-opportunity-card">
+                    <span class="future-number">01</span>
+                    <h3>DevSecOps Engineer</h3>
+                    <p>
+                        Integrates security practices into software development
+                        and deployment pipelines.
+                    </p>
+                </article>
+
+                <article class="future-opportunity-card">
+                    <span class="future-number">02</span>
+                    <h3>Cloud Security Engineer</h3>
+                    <p>
+                        Protects cloud infrastructure, applications,
+                        and digital resources.
+                    </p>
+                </article>
+
+                <article class="future-opportunity-card">
+                    <span class="future-number">03</span>
+                    <h3>Application Security Engineer</h3>
+                    <p>
+                        Identifies application vulnerabilities and promotes
+                        secure software development practices.
+                    </p>
+                </article>
+
+                <article class="future-opportunity-card">
+                    <span class="future-number">04</span>
+                    <h3>Security Automation Engineer</h3>
+                    <p>
+                        Develops automated tools and security checks
+                        to improve vulnerability detection.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- INDUSTRY TRENDS -->
+        <section class="future-section future-trends" id="industry-trends" data-reveal>
+
+            <div class="future-section-heading">
+                <span class="section-label">02 / INDUSTRY DEVELOPMENT</span>
+                <h2>Emerging Industry <span>Trends</span></h2>
+
+                <p>
+                    Changes in technology continue to influence how
+                    organizations develop and secure their systems.
+                </p>
+            </div>
+
+            <div class="future-trend-list">
+
+                <article class="future-trend-item">
+                    <div class="future-trend-icon">01</div>
+                    <div>
+                        <h3>Cloud-Native Security</h3>
+                        <p>
+                            Increasing adoption of cloud platforms and
+                            containerized applications creates a need
+                            for stronger cloud security practices.
+                        </p>
                     </div>
+                </article>
 
-                    <nav class="drawer-links"
-                         aria-label="Career exploration sections">
+                <article class="future-trend-item">
+                    <div class="future-trend-icon">02</div>
+                    <div>
+                        <h3>Artificial Intelligence in Cybersecurity</h3>
+                        <p>
+                            AI can support threat detection, security analysis,
+                            and automation while introducing new security challenges.
+                        </p>
+                    </div>
+                </article>
 
-                        <a href="career-exploration.html#overview">
-                            <span>01</span> Career Overview
-                        </a>
+                <article class="future-trend-item">
+                    <div class="future-trend-icon">03</div>
+                    <div>
+                        <h3>Automated Security Testing</h3>
+                        <p>
+                            Security testing is increasingly integrated into
+                            development pipelines to identify vulnerabilities
+                            earlier in the software lifecycle.
+                        </p>
+                    </div>
+                </article>
 
-                        <a href="career-exploration.html#careers">
-                            <span>02</span> Explore Career Paths
-                        </a>
+                <article class="future-trend-item">
+                    <div class="future-trend-icon">04</div>
+                    <div>
+                        <h3>Growing Cybersecurity Importance</h3>
+                        <p>
+                            Organizations need professionals who understand
+                            security, networking, software development,
+                            and risk management.
+                        </p>
+                    </div>
+                </article>
 
-                        <a href="career-exploration.html#devsecops">
-                            <span>03</span> DevSecOps Engineer
-                        </a>
+            </div>
 
-                        <a href="career-exploration.html#sysadmin">
-                            <span>04</span> System Administrator
-                        </a>
+        </section>
 
-                        <a href="career-exploration.html#appsec">
-                            <span>05</span> Application Security Engineer
-                        </a>
 
-                        <a href="career-exploration.html#comparison">
-                            <span>06</span> Career Comparison
-                        </a>
+        <!-- FUTURE OUTLOOK -->
+        <section class="future-section" id="future-outlook" data-reveal>
 
-                        <a href="career-exploration.html#reflection">
-                            <span>07</span> Personal Reflection
-                        </a>
+            <div class="future-section-heading">
+                <span class="section-label">03 / FUTURE OUTLOOK</span>
+                <h2>Future <span>Outlook</span></h2>
+            </div>
 
-                        <a href="career-exploration.html#references">
-                            <span>08</span> Research References
-                        </a>
+            <div class="future-outlook-grid">
 
-                    </nav>
+                <div class="future-stat-card">
+                    <span class="future-stat-number">21%</span>
 
-                </aside>
+                    <h3>Projected Employment Growth</h3>
 
-            </li>
+                    <p>
+                        Employment of information security analysts
+                        is projected to grow by 21% from 2025 to 2035.
+                    </p>
 
-            <li><a href="selected-career.html">Selected Career</a></li>
+                    <small>
+                        Source: U.S. Bureau of Labor Statistics
+                    </small>
+                </div>
 
-            <li><a href="future-prospects.html" class="active">Future Prospects</a></li>
+                <div class="future-outlook-content">
+                    <h3>Continuous Professional Growth</h3>
 
-            <li><a href="skills-gap.html">Skills & Gaps</a></li>
+                    <p>
+                        The increasing use of cloud computing, artificial
+                        intelligence, and digital services creates additional
+                        security challenges for organizations.
+                    </p>
 
-            <li><a href="development-plan.html">Development Plan</a></li>
+                    <p>
+                        DevSecOps professionals can remain competitive by
+                        continuously improving their programming, networking,
+                        cloud computing, automation, and cybersecurity skills.
+                    </p>
 
-            <li><a href="reflection.html">Reflection</a></li>
+                    <p>
+                        This employment projection refers to information
+                        security analysts rather than DevSecOps Engineers
+                        specifically. It provides a broader indication of
+                        cybersecurity career demand.
+                    </p>
+                </div>
 
-            <li><a href="evidence.html">Evidence</a></li>
+            </div>
 
-        </ul>
+        </section>
 
-    </nav>
 
-</header>
+        <!-- CONCLUSION -->
+        <section class="future-conclusion" id="conclusion" data-reveal>
 
-<!-- Drawer Overlay -->
-<div class="drawer-overlay" id="drawerOverlay"></div>
+            <span class="section-label">LOOKING AHEAD</span>
+
+            <h2>Preparing for the <span>Future</span></h2>
+
+            <p>
+                Building a career in DevSecOps requires continuous learning,
+                practical experience, and adaptability. Developing strong
+                foundations in programming, networking, cloud technologies,
+                and cybersecurity can help prepare me for future professional
+                opportunities.
+            </p>
+
+        </section>
+
+
+        <!-- REFERENCES -->
+        <section class="future-references" id="references" data-reveal>
+
+            <span class="section-label">RESEARCH SOURCES</span>
+            <h2>References</h2>
+
+            <ol>
+                <li>
+                    U.S. Bureau of Labor Statistics.
+                    <em>Information Security Analysts: Occupational Outlook Handbook.</em>
+                    <a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+                        target="_blank" rel="noopener noreferrer">
+                        View Source
+                    </a>
+                </li>
+
+                <li>
+                    World Economic Forum (2025).
+                    <em>The Future of Jobs Report 2025.</em>
+                    <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank"
+                        rel="noopener noreferrer">
+                        View Source
+                    </a>
+                </li>
+            </ol>
+
+        </section>
+
+    </main>
+        <script src="js/main.js"></script>
+</body>
+</html>

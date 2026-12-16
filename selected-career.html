@@ -1,107 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
 
-<!-- GLOBAL NAVIGATION -->
-<header class="header" id="top">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <nav class="navbar">
+    <meta name="description" content="My selected career as a DevSecOps Engineer.">
 
-        <a href="index.html" class="logo">
-            IW<span>.</span>
-        </a>
+    <title>Selected Career | Ilman Wafi</title>
 
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <link rel="stylesheet" href="css/style.css">
+</head>
 
-        <ul class="nav-links" id="navLinks">
+<body class="selected-career-page">
+    <!-- GLOBAL NAVIGATION -->
+    <header class="header" id="top">
 
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+        <nav class="navbar">
 
-            <!-- Career Exploration Dropdown -->
-            <li class="has-drawer">
+            <a href="index.html" class="logo">
+                IW<span>.</span>
+            </a>
 
-                <a href="career-exploration.html"
-                   id="careerDrawerTrigger"
-                   aria-haspopup="true"
-                   aria-expanded="false">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-                    Career Exploration
-                    <span class="drawer-arrow">⌄</span>
+            <ul class="nav-links" id="navLinks">
 
-                </a>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
 
-                <aside class="section-drawer"
-                       id="careerDrawer"
-                       aria-hidden="true">
+                <!-- Career Exploration Dropdown -->
+                <li class="has-drawer">
 
-                    <div class="drawer-header">
-                        <span class="section-label">QUICK NAVIGATION</span>
-                        <h2>Career Exploration</h2>
+                    <a href="career-exploration.html" id="careerDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Career Exploration
+                        <span class="drawer-arrow">⌄</span>
+
+                    </a>
+
+                    <aside class="section-drawer" id="careerDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Career Exploration</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Career exploration sections">
+
+                            <a href="career-exploration.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
+
+                            <a href="career-exploration.html#careers">
+                                <span>02</span> Explore Career Paths
+                            </a>
+
+                            <a href="career-exploration.html#devsecops">
+                                <span>03</span> DevSecOps Engineer
+                            </a>
+
+                            <a href="career-exploration.html#sysadmin">
+                                <span>04</span> System Administrator
+                            </a>
+
+                            <a href="career-exploration.html#appsec">
+                                <span>05</span> Application Security Engineer
+                            </a>
+
+                            <a href="career-exploration.html#comparison">
+                                <span>06</span> Career Comparison
+                            </a>
+
+                            <a href="career-exploration.html#reflection">
+                                <span>07</span> Personal Reflection
+                            </a>
+
+                            <a href="career-exploration.html#references">
+                                <span>08</span> Research References
+                            </a>
+
+                        </nav>
+
+                    </aside>
+
+                </li>
+
+                <li class="has-drawer">
+
+                    <a href="selected-career.html" id="selectedCareerDrawerTrigger" class="active" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Selected Career
+                        <span class="drawer-arrow">⌄</span>
+
+                    </a>
+
+                    <aside class="section-drawer" id="selectedCareerDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Selected Career</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Selected career sections">
+
+                            <a href="selected-career.html#overview">
+                                <span>01</span> Career Overview
+                            </a>
+
+                            <a href="selected-career.html#motivation">
+                                <span>02</span> My Motivation
+                            </a>
+
+                            <a href="selected-career.html#responsibilities">
+                                <span>03</span> Professional Responsibilities
+                            </a>
+
+                            <a href="selected-career.html#competencies">
+                                <span>04</span> Technical Skills
+                            </a>
+
+                            <a href="selected-career.html#technologies">
+                                <span>05</span> Tools & Technologies
+                            </a>
+
+                            <a href="selected-career.html#readiness">
+                                <span>06</span> Personal Readiness
+                            </a>
+
+                            <a href="selected-career.html#preparation">
+                                <span>07</span> Career Preparation
+                            </a>
+
+                            <a href="selected-career.html#vision">
+                                <span>08</span> Career Vision
+                            </a>
+
+                        </nav>
+
+                    </aside>
+
+                </li>
+
+                <!-- Future Prospects Drawer -->
+                <li class="has-drawer">
+                    <a href="future-prospects.html" id="futureProspectsDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Future Prospects
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="futureProspectsDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Future Prospects</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Future prospects sections">
+                            <a href="future-prospects.html#overview">Overview</a>
+                            <a href="future-prospects.html#career-opportunities">Career Opportunities</a>
+                            <a href="future-prospects.html#industry-trends">Industry Trends</a>
+                            <a href="future-prospects.html#future-outlook">Future Outlook</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!-- Skills & Gaps Drawer -->
+                <li class="has-drawer">
+                    <a href="skills-gap.html" id="skillsGapDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Skills & Gaps
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="skillsGapDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Skills & Gaps</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Skills and gaps sections">
+                            <a href="skills-gap.html#overview">Overview</a>
+                            <a href="skills-gap.html#current-skills">Current Skills</a>
+                            <a href="skills-gap.html#required-skills">Required Skills</a>
+                            <a href="skills-gap.html#skills-analysis">Skills Gap Analysis</a>
+                            <a href="skills-gap.html#improvement">Areas for Improvement</a>
+                        </nav>
+                    </aside>
+                </li>
+
+                <!-- Development Plan Drawer -->
+                <li class="has-drawer">
+                    <a href="development-plan.html" id="developmentPlanDrawerTrigger" aria-haspopup="true"
+                        aria-expanded="false">
+
+                        Development Plan
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="developmentPlanDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Development Plan</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Development plan sections">
+                            <a href="development-plan.html#overview">Overview</a>
+                            <a href="development-plan.html#short-term">Short-Term Goals</a>
+                            <a href="development-plan.html#medium-term">Medium-Term Goals</a>
+                            <a href="development-plan.html#long-term">Long-Term Goals</a>
+                            <a href="development-plan.html#roadmap">Development Roadmap</a>
+                            <a href="development-plan.html#references">References</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Reflection Drawer-->
+                <li class="has-drawer">
+                    <a href="reflection.html" id="reflectionDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Reflection
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="reflectionDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Reflection</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Reflection sections">
+                            <a href="reflection.html#overview">Overview</a>
+                            <a href="reflection.html#learning-experience">Learning Experience</a>
+                            <a href="reflection.html#self-assessment">Skills and Self-Assessment</a>
+                            <a href="reflection.html#personal-challenges">Personal Challenges</a>
+                            <a href="reflection.html#future-commitment">Future Commitment</a>
+                            <a href="reflection.html#conclusion">Conclusion</a>
+                        </nav>
+
+                    </aside>
+                </li>
+                <!--Evidence Drawer-->
+                <li class="has-drawer">
+                    <a href="evidence.html" id="evidenceDrawerTrigger" aria-haspopup="true" aria-expanded="false">
+
+                        Evidence
+                        <span class="drawer-arrow">⌄</span>
+                    </a>
+
+                    <aside class="section-drawer" id="evidenceDrawer" aria-hidden="true">
+
+                        <div class="drawer-header">
+                            <span class="section-label">QUICK NAVIGATION</span>
+                            <h2>Evidence</h2>
+                        </div>
+
+                        <nav class="drawer-links" aria-label="Evidence sections">
+                            <a href="evidence.html#overview">Overview</a>
+                            <a href="evidence.html#certificates">Certificates</a>
+                            <a href="evidence.html#projects">Projects</a>
+                            <a href="evidence.html#activities">Activities</a>
+                            <a href="evidence.html#achievements">Achievements</a>
+                        </nav>
+
+                    </aside>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Drawer Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="career-hero" id="overview">
+
+            <div class="career-hero-content" data-reveal>
+
+                <p class="section-label">MY SELECTED CAREER</p>
+
+                <h1>
+                    DevSecOps <span class="gradient-text">Engineer.</span>
+                </h1>
+
+                <p>
+                    Combining software development, IT operations and
+                    cybersecurity to build, deploy and maintain secure
+                    and reliable software systems.
+                </p>
+
+                <div class="career-hero-stats">
+                    <div>
+                        <strong>03</strong>
+                        <span>Core Areas</span>
                     </div>
 
-                    <nav class="drawer-links"
-                         aria-label="Career exploration sections">
+                    <div>
+                        <strong>CI/CD</strong>
+                        <span>Automation</span>
+                    </div>
 
-                        <a href="career-exploration.html#overview">
-                            <span>01</span> Career Overview
-                        </a>
+                    <div>
+                        <strong>SEC</strong>
+                        <span>Security First</span>
+                    </div>
+                </div>
 
-                        <a href="career-exploration.html#careers">
-                            <span>02</span> Explore Career Paths
-                        </a>
+                <a href="#motivation" class="btn btn-primary">
+                    Discover My Career →
+                </a>
 
-                        <a href="career-exploration.html#devsecops">
-                            <span>03</span> DevSecOps Engineer
-                        </a>
+            </div>
 
-                        <a href="career-exploration.html#sysadmin">
-                            <span>04</span> System Administrator
-                        </a>
+            <div class="career-hero-visual" data-reveal>
 
-                        <a href="career-exploration.html#appsec">
-                            <span>05</span> Application Security Engineer
-                        </a>
+                <div class="career-orbit"></div>
 
-                        <a href="career-exploration.html#comparison">
-                            <span>06</span> Career Comparison
-                        </a>
+                <div class="career-terminal">
 
-                        <a href="career-exploration.html#reflection">
-                            <span>07</span> Personal Reflection
-                        </a>
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">devsecops_pipeline.exe</span>
+                    </div>
 
-                        <a href="career-exploration.html#references">
-                            <span>08</span> Research References
-                        </a>
+                    <div class="terminal-body">
+                        <p><span class="code-purple">const</span> career = {</p>
+                        <p>&nbsp;&nbsp;development: <span class="code-green">"Build"</span>,</p>
+                        <p>&nbsp;&nbsp;operations: <span class="code-green">"Deploy"</span>,</p>
+                        <p>&nbsp;&nbsp;security: <span class="code-green">"Protect"</span></p>
+                        <p>};</p>
+                        <br>
+                        <p class="code-blue">// Secure software delivery</p>
+                        <p class="terminal-success">✓ Security integrated</p>
+                    </div>
 
-                    </nav>
+                </div>
 
-                </aside>
+            </div>
 
-            </li>
+        </section>
 
-            <li><a href="selected-career.html" class="active">Selected Career</a></li>
 
-            <li><a href="future-prospects.html">Future Prospects</a></li>
+        <!-- CAREER MOTIVATION -->
+        <section class="section career-intro" id="motivation">
 
-            <li><a href="skills-gap.html">Skills & Gaps</a></li>
+            <div class="section-heading" data-reveal>
+                <p class="section-label">01 / MY MOTIVATION</p>
 
-            <li><a href="development-plan.html">Development Plan</a></li>
+                <h2>Why I Chose <span>DevSecOps.</span></h2>
 
-            <li><a href="reflection.html">Reflection</a></li>
+                <p>
+                    Connecting my interest in software development
+                    with the growing importance of cybersecurity.
+                </p>
+            </div>
 
-            <li><a href="evidence.html">Evidence</a></li>
+            <div class="career-intro-text" data-reveal>
 
-        </ul>
+                <p>
+                    I selected DevSecOps Engineer as my preferred career
+                    because it combines three areas of technology that
+                    interest me: software development, IT operations
+                    and cybersecurity. As a Computer Science student
+                    specialising in Software Development, I have
+                    developed an interest in understanding how software
+                    applications are created and maintained.
+                </p>
 
-    </nav>
+                <p>
+                    Through my career exploration, I discovered that
+                    software development does not end when an application
+                    is completed. Applications must also be tested,
+                    deployed, monitored and protected against potential
+                    security threats. DevSecOps provides an approach
+                    that integrates security throughout these processes.
+                </p>
 
-</header>
+                <p>
+                    This career offers an opportunity to build upon my
+                    existing programming knowledge while developing
+                    additional skills in automation, infrastructure
+                    management and cybersecurity.
+                </p>
 
-<!-- Drawer Overlay -->
-<div class="drawer-overlay" id="drawerOverlay"></div>
+            </div>
+
+        </section>
+
+
+        <!-- CAREER OVERVIEW -->
+        <section class="section" id="career-overview">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">02 / CAREER OVERVIEW</p>
+
+                <h2>Understanding <span>DevSecOps.</span></h2>
+
+                <p>
+                    Integrating security into every stage of the
+                    software development lifecycle.
+                </p>
+            </div>
+
+            <div class="career-card-grid">
+
+                <article class="career-card" data-reveal>
+                    <span class="career-number">01</span>
+                    <div class="career-card-icon">⌘</div>
+
+                    <p class="career-category">DEVELOPMENT</p>
+
+                    <h3>Build</h3>
+
+                    <p>
+                        Develop software applications, write code,
+                        manage source code and implement new features.
+                    </p>
+                </article>
+
+                <article class="career-card" data-reveal>
+                    <span class="career-number">02</span>
+                    <div class="career-card-icon">⚙</div>
+
+                    <p class="career-category">OPERATIONS</p>
+
+                    <h3>Deploy</h3>
+
+                    <p>
+                        Automate software testing, deployment,
+                        infrastructure management and application monitoring.
+                    </p>
+                </article>
+
+                <article class="career-card" data-reveal>
+                    <span class="career-number">03</span>
+                    <div class="career-card-icon">⌑</div>
+
+                    <p class="career-category">SECURITY</p>
+
+                    <h3>Protect</h3>
+
+                    <p>
+                        Identify vulnerabilities, perform security testing
+                        and integrate protection into development workflows.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESPONSIBILITIES -->
+        <section class="section" id="responsibilities">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">03 / PROFESSIONAL RESPONSIBILITIES</p>
+
+                <h2>What Does a <span>DevSecOps Engineer Do?</span></h2>
+
+                <p>
+                    Key responsibilities involved in delivering
+                    secure and reliable software.
+                </p>
+            </div>
+
+            <div class="career-intro-text" data-reveal>
+
+                <ul class="career-list">
+                    <li>Integrate security practices into the software development lifecycle.</li>
+                    <li>Automate software building, testing and deployment through CI/CD pipelines.</li>
+                    <li>Perform security scanning to identify vulnerabilities in source code and dependencies.</li>
+                    <li>Manage containerisation and deployment technologies such as Docker and Kubernetes.</li>
+                    <li>Monitor application performance, system reliability and potential security threats.</li>
+                    <li>Collaborate with developers, security teams and IT operations personnel.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL COMPETENCIES -->
+        <section class="section" id="competencies">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">04 / REQUIRED COMPETENCIES</p>
+
+                <h2>Technical <span>Skills.</span></h2>
+
+                <p>
+                    Essential technical knowledge and capabilities
+                    required for a DevSecOps career.
+                </p>
+            </div>
+
+            <div class="skill-grid">
+
+                <div class="skill-item" data-reveal>
+                    <span>01</span>
+                    <h4>Programming</h4>
+                    <p>Python, Java, scripting and backend development.</p>
+                </div>
+
+                <div class="skill-item" data-reveal>
+                    <span>02</span>
+                    <h4>CI/CD Pipelines</h4>
+                    <p>Automated building, testing and software deployment.</p>
+                </div>
+
+                <div class="skill-item" data-reveal>
+                    <span>03</span>
+                    <h4>Containerisation</h4>
+                    <p>Docker, Kubernetes and container management.</p>
+                </div>
+
+                <div class="skill-item" data-reveal>
+                    <span>04</span>
+                    <h4>Cloud Computing</h4>
+                    <p>AWS, Microsoft Azure and Google Cloud.</p>
+                </div>
+
+                <div class="skill-item" data-reveal>
+                    <span>05</span>
+                    <h4>Security Testing</h4>
+                    <p>SAST, DAST, dependency scanning and vulnerability assessment.</p>
+                </div>
+
+                <div class="skill-item" data-reveal>
+                    <span>06</span>
+                    <h4>Version Control</h4>
+                    <p>Git, GitHub and collaborative source code management.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOOLS AND TECHNOLOGIES -->
+        <section class="section" id="technologies">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">05 / TECHNOLOGY STACK</p>
+
+                <h2>Tools & <span>Technologies.</span></h2>
+
+                <p>
+                    Examples of tools commonly used across
+                    DevSecOps workflows.
+                </p>
+            </div>
+
+            <div class="tag-container" data-reveal>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Jenkins</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>Terraform</span>
+                <span>SonarQube</span>
+                <span>OWASP ZAP</span>
+                <span>Linux</span>
+                <span>AWS</span>
+                <span>Microsoft Azure</span>
+                <span>Python</span>
+            </div>
+
+        </section>
+
+
+        <!-- MY CURRENT READINESS -->
+        <section class="section" id="readiness">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">06 / PERSONAL READINESS</p>
+
+                <h2>Where I Am <span>Today.</span></h2>
+
+                <p>
+                    Relating my current academic background and
+                    development experience to my selected career.
+                </p>
+            </div>
+
+            <div class="reflection-grid">
+
+                <article class="reflection-card" data-reveal>
+                    <span class="reflection-number">01</span>
+
+                    <h3>Academic Background</h3>
+
+                    <p>
+                        My Bachelor's degree in Computer Science
+                        (Software Development) has provided a foundation
+                        in programming, software development and database
+                        management.
+                    </p>
+
+                    <div class="tag-container">
+                        <span>Java</span>
+                        <span>PHP</span>
+                        <span>HTML & CSS</span>
+                        <span>Database</span>
+                    </div>
+                </article>
+
+                <article class="reflection-card" data-reveal>
+                    <span class="reflection-number">02</span>
+
+                    <h3>Project Experience</h3>
+
+                    <p>
+                        Developing the Ez Travel web system has given
+                        me practical exposure to application development,
+                        role-based access and session management.
+                    </p>
+
+                    <div class="tag-container">
+                        <span>Web Development</span>
+                        <span>Authentication</span>
+                        <span>Database Integration</span>
+                    </div>
+                </article>
+
+                <article class="reflection-card" data-reveal>
+                    <span class="reflection-number">03</span>
+
+                    <h3>Areas to Improve</h3>
+
+                    <p>
+                        I still need practical experience in DevOps
+                        workflows, infrastructure automation and
+                        cybersecurity tools.
+                    </p>
+
+                    <div class="tag-container">
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>CI/CD</span>
+                        <span>Cloud Security</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER PREPARATION -->
+        <section class="section" id="preparation">
+
+            <div class="section-heading" data-reveal>
+                <p class="section-label">07 / PROFESSIONAL DEVELOPMENT</p>
+
+                <h2>Preparing for My <span>Future.</span></h2>
+
+                <p>
+                    Areas I intend to focus on to develop the
+                    knowledge and experience required for this career.
+                </p>
+            </div>
+
+            <div class="career-path">
+
+                <div class="career-path-item" data-reveal>
+                    <span>01</span>
+                    <h4>Strengthen Programming Skills</h4>
+                    <p>
+                        Improve Python and scripting knowledge while
+                        continuing to develop software applications.
+                    </p>
+                </div>
+
+                <div class="career-path-item" data-reveal>
+                    <span>02</span>
+                    <h4>Learn DevOps Fundamentals</h4>
+                    <p>
+                        Practise Git, Linux, CI/CD pipelines and
+                        containerisation.
+                    </p>
+                </div>
+
+                <div class="career-path-item" data-reveal>
+                    <span>03</span>
+                    <h4>Develop Security Knowledge</h4>
+                    <p>
+                        Study secure coding, vulnerability assessment
+                        and automated security testing.
+                    </p>
+                </div>
+
+                <div class="career-path-item" data-reveal>
+                    <span>04</span>
+                    <h4>Gain Practical Experience</h4>
+                    <p>
+                        Build projects, complete relevant training
+                        and seek opportunities to apply DevSecOps practices.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER VISION -->
+        <section class="section overall-reflection" id="vision">
+
+            <div class="final-reflection" data-reveal>
+
+                <p class="section-label">08 / MY CAREER VISION</p>
+
+                <h3>Building Secure Software for the Future.</h3>
+
+                <p>
+                    My goal is to develop into a DevSecOps Engineer
+                    who can contribute to building secure, reliable
+                    and efficient software systems. I recognise that
+                    I still have technical gaps to address, particularly
+                    in automation, cloud infrastructure and security
+                    practices. Through continuous learning, practical
+                    projects and professional development, I aim to
+                    gradually build the skills needed to enter this field.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 Ilman Wafi. All rights reserved.</p>
+    </footer>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
