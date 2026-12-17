@@ -340,7 +340,7 @@ if (involvementPhoto) {
     const activities = [
         {
             image: "assets/images/activity-1.webp",
-            title: "PMFIK Activities",
+            title: "Festival Kebudayaan Raya Sarong",
             description: "My involvement in organizing faculty activities and promoting sportsmanship, unity and collaboration."
         },
         {
@@ -351,7 +351,7 @@ if (involvementPhoto) {
         {
             image: "assets/images/activity-3.webp",
             title: "SAF Edisi ke-14",
-            description: "Represented the Faculty of Informatics and Computing in Sukan Antara Fakulti."
+            description: "Represented the Faculty of Informatics and Computing in Sukan Antara Fakulti. I handled all the athletes and make sure their welfare are guaranteed and their needs are fulfilled."
         }
     ];
 
@@ -373,5 +373,45 @@ if (involvementPhoto) {
             involvementPhoto.style.opacity = "1";
         }, 200);
 
+    });
+}
+// Evidence Image Lightbox
+const evidenceImages = document.querySelectorAll(".evidence-image img");
+
+if (evidenceImages.length > 0) {
+    const lightbox = document.createElement("div");
+    lightbox.className = "evidence-lightbox";
+
+    const enlargedImage = document.createElement("img");
+    lightbox.appendChild(enlargedImage);
+
+    // Close when clicking outside the image
+    lightbox.addEventListener("click", function () {
+        lightbox.remove();
+        document.body.style.overflow = "";
+    });
+
+    // Prevent closing when clicking the enlarged image
+    enlargedImage.addEventListener("click", function (event) {
+        event.stopPropagation();
+    });
+
+    // Open image when clicked
+    evidenceImages.forEach(function (image) {
+        image.addEventListener("click", function () {
+            enlargedImage.src = image.src;
+            enlargedImage.alt = image.alt;
+
+            document.body.appendChild(lightbox);
+            document.body.style.overflow = "hidden";
+        });
+    });
+
+    // Close using Escape key
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && lightbox.isConnected) {
+            lightbox.remove();
+            document.body.style.overflow = "";
+        }
     });
 }
